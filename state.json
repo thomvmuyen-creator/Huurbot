@@ -3,9 +3,9 @@
   "Directwonen": 0,
   "HS Makelaars": 0,
   "Huurportaal": 0,
-  "Huurstunt": 94,
-  "Ikwilhuren.nu": 1,
-  "vb&t": 202
+  "Huurstunt": 95,
+  "Ikwilhuren.nu": 0,
+  "vb&t": 203
  },
  "listings": {
   "https://directwonen.nl/huurwoningen-huren/dordrecht/hellingen/kamer-522301": {
@@ -56,42 +56,6 @@
    "titel": "Troelstraweg, Dordrecht",
    "url": "https://directwonen.nl/huurwoningen-huren/dordrecht/troelstraweg/woning-522196"
   },
-  "https://directwonen.nl/verhuren/kamer-barendrecht": {
-   "detail": true,
-   "first_seen": 1793288466,
-   "img": "https://resources.directwonen.nl/Content/img/tiles.png",
-   "plaats": "oud-beijerland",
-   "pogingen": 2,
-   "prijs": 415,
-   "seed": false,
-   "site": "Directwonen",
-   "titel": "Barendrecht",
-   "url": "https://directwonen.nl/verhuren/kamer-barendrecht"
-  },
-  "https://directwonen.nl/verhuren/kamer-hoogvliet-rotterdam": {
-   "detail": true,
-   "first_seen": 1793288478,
-   "img": "https://resources.directwonen.nl/Content/img/tiles.png",
-   "plaats": "oud-beijerland",
-   "pogingen": 2,
-   "prijs": 415,
-   "seed": false,
-   "site": "Directwonen",
-   "titel": "Hoogvliet Rotterdam",
-   "url": "https://directwonen.nl/verhuren/kamer-hoogvliet-rotterdam"
-  },
-  "https://directwonen.nl/verhuren/kamer-numansdorp": {
-   "detail": true,
-   "first_seen": 1793288460,
-   "img": "https://resources.directwonen.nl/Content/img/tiles.png",
-   "plaats": "oud-beijerland",
-   "pogingen": 2,
-   "prijs": 415,
-   "seed": false,
-   "site": "Directwonen",
-   "titel": "Numansdorp",
-   "url": "https://directwonen.nl/verhuren/kamer-numansdorp"
-  },
   "https://directwonen.nl/verhuren/kamer-rhoon": {
    "detail": true,
    "first_seen": 1793919197,
@@ -115,30 +79,6 @@
    "site": "Directwonen",
    "titel": "Schiedam",
    "url": "https://directwonen.nl/verhuren/kamer-schiedam"
-  },
-  "https://directwonen.nl/verhuren/kamer-spijkenisse": {
-   "detail": true,
-   "first_seen": 1793288472,
-   "img": "https://resources.directwonen.nl/Content/img/tiles.png",
-   "plaats": "oud-beijerland",
-   "pogingen": 2,
-   "prijs": 415,
-   "seed": false,
-   "site": "Directwonen",
-   "titel": "Spijkenisse",
-   "url": "https://directwonen.nl/verhuren/kamer-spijkenisse"
-  },
-  "https://directwonen.nl/verhuren/kamer-zuidland": {
-   "detail": true,
-   "first_seen": 1793288454,
-   "img": "https://resources.directwonen.nl/Content/img/tiles.png",
-   "plaats": "oud-beijerland",
-   "pogingen": 2,
-   "prijs": 415,
-   "seed": false,
-   "site": "Directwonen",
-   "titel": "Zuidland",
-   "url": "https://directwonen.nl/verhuren/kamer-zuidland"
   },
   "https://huurportaal.nl/listings/2-room-apartment-to-let-in-johan-de-wittstraat-27a-3311-kg-dordrecht-netherlands-pc0ece0": {
    "detail": true,
@@ -694,15 +634,15 @@
    "kaarten": 0
   },
   "Ikwilhuren.nu": {
-   "fouten": 3,
+   "fouten": 0,
    "in_plaatsen": 0,
-   "kaarten": 0
+   "kaarten": 28
   },
   "_details": {
    "fouten": {},
-   "met_datum": 1,
-   "met_foto": 8,
-   "opgehaald": 8
+   "met_datum": 0,
+   "met_foto": 7,
+   "opgehaald": 7
   },
   "vb&t": {
    "fouten": 0,
