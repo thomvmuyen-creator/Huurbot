@@ -3,9 +3,9 @@
   "Directwonen": 0,
   "HS Makelaars": 0,
   "Huurportaal": 0,
-  "Huurstunt": 95,
+  "Huurstunt": 96,
   "Ikwilhuren.nu": 0,
-  "vb&t": 203
+  "vb&t": 204
  },
  "listings": {
   "https://directwonen.nl/huurwoningen-huren/dordrecht/hellingen/kamer-522301": {
@@ -641,8 +641,8 @@
   "_details": {
    "fouten": {},
    "met_datum": 0,
-   "met_foto": 7,
-   "opgehaald": 7
+   "met_foto": 0,
+   "opgehaald": 0
   },
   "vb&t": {
    "fouten": 0,
