@@ -3,9 +3,9 @@
   "Directwonen": 0,
   "HS Makelaars": 0,
   "Huurportaal": 0,
-  "Huurstunt": 97,
+  "Huurstunt": 98,
   "Ikwilhuren.nu": 0,
-  "vb&t": 205
+  "vb&t": 206
  },
  "listings": {
   "https://directwonen.nl/huurwoningen-huren/dordrecht/hellingen/kamer-522301": {
@@ -158,45 +158,6 @@
    "titel": "Apartment At Perengaarde Zuid Holland Hendrik Ido Ambacht 3344 Ps",
    "url": "https://huurportaal.nl/listings/apartment-at-perengaarde-zuid-holland-hendrik-ido-ambacht-3344-ps-pd8d9cb"
   },
-  "https://huurportaal.nl/listings/apartment-at-schooldwarsstraat-zuid-holland-papendrecht-3351-at-p4571b5": {
-   "detail": true,
-   "first_seen": 1793339654,
-   "img": "https://cdn.realmark.cloud/marketsuite/media/projects/2636/publicPhotos/6a0ea811-6d14-4a6e-b3b5-bf5af1b7c955/f69874ce-b750-4e15-86d7-2dfe453.webp",
-   "plaats": "papendrecht",
-   "pogingen": 1,
-   "prijs": 963,
-   "published": 1793338325,
-   "seed": false,
-   "site": "Huurportaal",
-   "titel": "Apartment At Schooldwarsstraat Zuid Holland Papendrecht 3351 At",
-   "url": "https://huurportaal.nl/listings/apartment-at-schooldwarsstraat-zuid-holland-papendrecht-3351-at-p4571b5"
-  },
-  "https://huurportaal.nl/listings/apartment-at-schooldwarsstraat-zuid-holland-papendrecht-3351-at-pd6769d": {
-   "detail": true,
-   "first_seen": 1793339648,
-   "img": "https://cdn.realmark.cloud/marketsuite/media/projects/2636/publicPhotos/05aebc8f-b088-4ab1-b580-20ed45d9bb74/f83270d2-c29b-4e9c-97a7-a297639.webp",
-   "plaats": "papendrecht",
-   "pogingen": 1,
-   "prijs": 963,
-   "published": 1781168555,
-   "seed": false,
-   "site": "Huurportaal",
-   "titel": "Apartment At Schooldwarsstraat Zuid Holland Papendrecht 3351 At",
-   "url": "https://huurportaal.nl/listings/apartment-at-schooldwarsstraat-zuid-holland-papendrecht-3351-at-pd6769d"
-  },
-  "https://huurportaal.nl/listings/apartment-at-schooldwarsstraat-zuid-holland-papendrecht-3351-at-pef0094": {
-   "detail": true,
-   "first_seen": 1793339660,
-   "img": "https://cdn.realmark.cloud/marketsuite/media/projects/2636/publicPhotos/82f133c6-af4f-426e-9ac3-d4c92362415a/617af780-b335-40b4-a063-1fa5d08.webp",
-   "plaats": "papendrecht",
-   "pogingen": 1,
-   "prijs": 963,
-   "published": 1793338325,
-   "seed": false,
-   "site": "Huurportaal",
-   "titel": "Apartment At Schooldwarsstraat Zuid Holland Papendrecht 3351 At",
-   "url": "https://huurportaal.nl/listings/apartment-at-schooldwarsstraat-zuid-holland-papendrecht-3351-at-pef0094"
-  },
   "https://huurportaal.nl/listings/apartment-at-zonnedauw-zuid-holland-papendrecht-3353-cz-pc85bf8": {
    "detail": true,
    "first_seen": 1795809447,
@@ -340,19 +301,6 @@
    "titel": "Huurwoning Papendrecht",
    "url": "https://huurportaal.nl/listings/huurwoning-papendrecht-paf6e29"
   },
-  "https://huurportaal.nl/listings/huurwoning-ridderkerk-p353951": {
-   "detail": true,
-   "first_seen": 1793339666,
-   "img": "https://www.gapph.nl/images/woonruimte/tijdelijke-huurwoning-ridderkerk-1927-20372-800.jpg",
-   "plaats": "ridderkerk",
-   "pogingen": 1,
-   "prijs": 625,
-   "published": 1793337716,
-   "seed": false,
-   "site": "Huurportaal",
-   "titel": "Huurwoning Ridderkerk",
-   "url": "https://huurportaal.nl/listings/huurwoning-ridderkerk-p353951"
-  },
   "https://huurportaal.nl/listings/huurwoning-ridderkerk-pb4dd57": {
    "detail": true,
    "first_seen": 1795862435,
@@ -430,19 +378,6 @@
    "site": "Huurportaal",
    "titel": "Per Direct Te Huur",
    "url": "https://huurportaal.nl/listings/per-direct-te-huur-pe8e744"
-  },
-  "https://huurportaal.nl/listings/room-at-dordrecht-p817d47": {
-   "detail": true,
-   "first_seen": 1793360705,
-   "img": "https://static.homesearch.nl/photos/1727848928-70016.jpg",
-   "plaats": "dordrecht",
-   "pogingen": 1,
-   "prijs": 780,
-   "published": 1793337661,
-   "seed": false,
-   "site": "Huurportaal",
-   "titel": "Room At Dordrecht",
-   "url": "https://huurportaal.nl/listings/room-at-dordrecht-p817d47"
   },
   "https://huurportaal.nl/listings/te-huur-appartement-grote-spuistraat-in-dordrecht-p9e370f": {
    "detail": true,
