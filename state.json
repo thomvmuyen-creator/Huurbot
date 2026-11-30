@@ -1,11 +1,11 @@
 {
  "health": {
   "Directwonen": 0,
-  "HS Makelaars": 2,
+  "HS Makelaars": 3,
   "Huurportaal": 0,
-  "Huurstunt": 100,
+  "Huurstunt": 101,
   "Ikwilhuren.nu": 0,
-  "vb&t": 208
+  "vb&t": 209
  },
  "listings": {
   "https://directwonen.nl/huurwoningen-huren/dordrecht/hellingen/kamer-522301": {
@@ -237,19 +237,6 @@
    "site": "Huurportaal",
    "titel": "Appartement Te Huur",
    "url": "https://huurportaal.nl/listings/appartement-te-huur-p9a4bca"
-  },
-  "https://huurportaal.nl/listings/appartement-te-huur-pbde6b2": {
-   "detail": true,
-   "first_seen": 1793428891,
-   "img": "https://cloud.funda.nl/tiara-media/343d2852-78ab-4e3f-b019-e0107acd00b1/c3d74225-bf3b-45fe-aa63-d3e80c162e16",
-   "plaats": "dordrecht",
-   "pogingen": 1,
-   "prijs": 1500,
-   "published": 1793415811,
-   "seed": false,
-   "site": "Huurportaal",
-   "titel": "Appartement Te Huur",
-   "url": "https://huurportaal.nl/listings/appartement-te-huur-pbde6b2"
   },
   "https://huurportaal.nl/listings/beverwijcksplaats-6d-dordrecht-p71d8e5": {
    "detail": true,
@@ -547,7 +534,7 @@
   "Ikwilhuren.nu": {
    "fouten": 0,
    "in_plaatsen": 0,
-   "kaarten": 28
+   "kaarten": 30
   },
   "_details": {
    "fouten": {},
