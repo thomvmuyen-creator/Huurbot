@@ -1,25 +1,13 @@
 {
  "health": {
   "Directwonen": 0,
-  "HS Makelaars": 5,
+  "HS Makelaars": 6,
   "Huurportaal": 0,
-  "Huurstunt": 103,
+  "Huurstunt": 104,
   "Ikwilhuren.nu": 0,
-  "vb&t": 211
+  "vb&t": 212
  },
  "listings": {
-  "https://directwonen.nl/huurwoningen-huren/dordrecht/hellingen/kamer-522301": {
-   "detail": true,
-   "first_seen": 1793565506,
-   "img": "https://resources.directwonen.nl/image/ada2eb2b-b335-4803-859b-87683f1b29b5",
-   "plaats": "dordrecht",
-   "pogingen": 1,
-   "prijs": 780,
-   "seed": false,
-   "site": "Directwonen",
-   "titel": "Hellingen, Dordrecht",
-   "url": "https://directwonen.nl/huurwoningen-huren/dordrecht/hellingen/kamer-522301"
-  },
   "https://directwonen.nl/huurwoningen-huren/dordrecht/johan-de-wittstraat/appartement-523564": {
    "detail": true,
    "first_seen": 1794063061,
@@ -147,6 +135,19 @@
    "titel": "Apartment At Zonnedauw Zuid Holland Papendrecht 3353 Cz",
    "url": "https://huurportaal.nl/listings/apartment-at-zonnedauw-zuid-holland-papendrecht-3353-cz-pc85bf8"
   },
+  "https://huurportaal.nl/listings/apartment-for-rent-at-mauritsstraat-netherlands-p45cf46": {
+   "detail": true,
+   "first_seen": 1796226759,
+   "img": "https://d1rf1jwua027xh.cloudfront.net/portfolio_d485e209-8ec6-440b-b1de-410c3a88652d/listings/listing_b08f8fd5-2b38-4c2d-8310-1efabd776326/media/414_360x240.jpg?Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6ICJodHRwczovL2QxcmYxand1YTAyN3hoLmNsb3VkZnJvbnQubmV0L3BvcnRmb2xpb19kNDg1ZTIwOS04ZWM2LTQ0MGItYjFkZS00MTBjM2E4ODY1MmQvbGlzdGluZ3MvbGlzdGluZ19iMDhmOGZkNS0yYjM4LTRjMmQtODMxMC0xZWZhYmQ3NzYzMjYvbWVkaWEvNDE0XzM2MHgyNDAuanBnIiwgIkNvbmRpdGlvbiI6IHsiRGF0ZUxlc3NUaGFuIjogeyJBV1M6RXBvY2hUaW1lIjogMjE0NzQ4MzY0N319fV19&Signature=HgHJ47Giucf3bR4GTkV9Ji9saPPgh5n91UI5JmmeUbYbNVdcZ%2BfjRKnLqe7VM89NRzCFPpnuZ78CRrL7YPxztPKGOk%2BfduLKexFJCie4A6EclRCE3ZCfFVh530Ok1QqacxGn56ynu58lC47h%2BcbHBiKQDv9CpDIISZofUWL8%2FGRUiJZuFR6ZaCXFQv80a1T%2BzoUuESPrWVlv4efibdTFPb9eoCghYjljiK8JgJUiJz%2FDVFxQWHHl1q5EfM%2BGfKL0GGEQImGmgEx73F7KbILI%2Fyg3EjsfXabc%2FUM8pZATsrMu7ZxIuivE6FVQ4g%2FCGDPw1NX5dsvB7Vo9WnB3ZViy6A%3D%3D&Key-Pair-Id=K194587S03REZY",
+   "plaats": "hendrik-ido-ambacht",
+   "pogingen": 1,
+   "prijs": 836,
+   "published": 1796188288,
+   "seed": false,
+   "site": "Huurportaal",
+   "titel": "Apartment For Rent At Mauritsstraat Netherlands",
+   "url": "https://huurportaal.nl/listings/apartment-for-rent-at-mauritsstraat-netherlands-p45cf46"
+  },
   "https://huurportaal.nl/listings/apartment-for-rent-at-voorstraat-netherlands-p8a9165": {
    "detail": true,
    "first_seen": 1794390966,
@@ -263,6 +264,19 @@
    "site": "Huurportaal",
    "titel": "Beverwijcksplaats 6D Dordrecht",
    "url": "https://huurportaal.nl/listings/beverwijcksplaats-6d-dordrecht-p71d8e5"
+  },
+  "https://huurportaal.nl/listings/huurwoning-alblasserdam-p05d3fc": {
+   "detail": true,
+   "first_seen": 1796226753,
+   "img": "https://www.gapph.nl/images/woonruimte/tijdelijke-huurwoning-alblasserdam-1706-16856-800.jpg",
+   "plaats": "alblasserdam",
+   "pogingen": 1,
+   "prijs": 481,
+   "published": 1796188555,
+   "seed": false,
+   "site": "Huurportaal",
+   "titel": "Huurwoning Alblasserdam",
+   "url": "https://huurportaal.nl/listings/huurwoning-alblasserdam-p05d3fc"
   },
   "https://huurportaal.nl/listings/huurwoning-papendrecht-paf6e29": {
    "detail": true,
@@ -439,6 +453,7 @@
   "https://huurportaal.nl/listings/apartment-at-zonnedauw-zuid-holland-papendrecht-3353-cz-pc85bf8": 1795809447,
   "https://huurportaal.nl/listings/apartment-for-rent-at-jeroen-boschlaan-netherlands-p5a8f40": 1792146878,
   "https://huurportaal.nl/listings/apartment-for-rent-at-mauritsstraat-netherlands-p332e6b": 1792833977,
+  "https://huurportaal.nl/listings/apartment-for-rent-at-mauritsstraat-netherlands-p45cf46": 1796226759,
   "https://huurportaal.nl/listings/apartment-for-rent-at-stationsstraat-netherlands-p2aeb44": 1792314538,
   "https://huurportaal.nl/listings/apartment-for-rent-at-voorstraat-netherlands-p8a9165": 1794390966,
   "https://huurportaal.nl/listings/apartment-for-rent-in-nieuwe-lampetsteeg-29-3311ha-dordrecht-centrum-dordrecht-pa1bf75": 1792146878,
@@ -463,6 +478,7 @@
   "https://huurportaal.nl/listings/appartement-te-huur-ped20d0": 1792683240,
   "https://huurportaal.nl/listings/beverwijcksplaats-6d-dordrecht-p71d8e5": 1794911544,
   "https://huurportaal.nl/listings/house-in-oranjestraat-netherlands-pb0ca9d": 1792146878,
+  "https://huurportaal.nl/listings/huurwoning-alblasserdam-p05d3fc": 1796226759,
   "https://huurportaal.nl/listings/huurwoning-dordrecht-p74f582": 1793172497,
   "https://huurportaal.nl/listings/huurwoning-papendrecht-p25344c": 1792146878,
   "https://huurportaal.nl/listings/huurwoning-papendrecht-paf6e29": 1794992715,
@@ -514,8 +530,8 @@
  "status": {
   "Directwonen": {
    "fouten": 0,
-   "in_plaatsen": 42,
-   "kaarten": 49
+   "in_plaatsen": 40,
+   "kaarten": 47
   },
   "HS Makelaars": {
    "fouten": 1,
@@ -524,8 +540,8 @@
   },
   "Huurportaal": {
    "fouten": 1,
-   "in_plaatsen": 63,
-   "kaarten": 65
+   "in_plaatsen": 65,
+   "kaarten": 67
   },
   "Huurstunt": {
    "fouten": 12,
@@ -539,9 +555,9 @@
   },
   "_details": {
    "fouten": {},
-   "met_datum": 1,
-   "met_foto": 1,
-   "opgehaald": 1
+   "met_datum": 2,
+   "met_foto": 2,
+   "opgehaald": 2
   },
   "vb&t": {
    "fouten": 0,
