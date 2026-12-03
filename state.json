@@ -1,11 +1,11 @@
 {
  "health": {
   "Directwonen": 0,
-  "HS Makelaars": 6,
+  "HS Makelaars": 7,
   "Huurportaal": 0,
-  "Huurstunt": 104,
+  "Huurstunt": 105,
   "Ikwilhuren.nu": 0,
-  "vb&t": 212
+  "vb&t": 213
  },
  "listings": {
   "https://directwonen.nl/huurwoningen-huren/dordrecht/johan-de-wittstraat/appartement-523564": {
@@ -82,6 +82,19 @@
    "site": "Huurportaal",
    "titel": "2 Room In The Heart Of Historic Dordrecht",
    "url": "https://huurportaal.nl/listings/2-room-in-the-heart-of-historic-dordrecht-p95cda5"
+  },
+  "https://huurportaal.nl/listings/apartment-at-cederhout-zuid-holland-barendrecht-2994-hc-p6bdaac": {
+   "detail": true,
+   "first_seen": 1796319301,
+   "img": "https://cdn.realmark.cloud/marketsuite/media/projects/4042/publicPhotos/481e3cab-b030-4ada-a1e5-1d8f8b891d2d/03701e5c-66bc-456d-b016-f99532a.webp",
+   "plaats": "barendrecht",
+   "pogingen": 1,
+   "prijs": 1398,
+   "published": 1796227438,
+   "seed": false,
+   "site": "Huurportaal",
+   "titel": "Apartment At Cederhout Zuid Holland Barendrecht 2994 Hc",
+   "url": "https://huurportaal.nl/listings/apartment-at-cederhout-zuid-holland-barendrecht-2994-hc-p6bdaac"
   },
   "https://huurportaal.nl/listings/apartment-at-perengaarde-zuid-holland-hendrik-ido-ambacht-3344-ps-p7548a8": {
    "detail": true,
@@ -356,6 +369,19 @@
    "titel": "Liv Residential Woning Van Beuningenhaven 79 2993Ej Barendrecht In Barendrecht Barendrecht",
    "url": "https://huurportaal.nl/listings/liv-residential-woning-van-beuningenhaven-79-2993ej-barendrecht-in-barendrecht-barendrecht-pc2deb4"
   },
+  "https://huurportaal.nl/listings/over-deze-woonruimte-p58796a": {
+   "detail": true,
+   "first_seen": 1796319295,
+   "img": "https://maxxhuren.nl/cdn-cgi/image/width=1600,height=1000,quality=90,format=webp,fit=scale-down,onerror=redirect/https://maxxhuren.nl/static/files/objects/steenwijk/stationsplein/10-y/voorkant.JPG",
+   "plaats": "dordrecht",
+   "pogingen": 1,
+   "prijs": 906,
+   "published": 1796274581,
+   "seed": false,
+   "site": "Huurportaal",
+   "titel": "Over Deze Woonruimte",
+   "url": "https://huurportaal.nl/listings/over-deze-woonruimte-p58796a"
+  },
   "https://huurportaal.nl/listings/per-direct-te-huur-pe8e744": {
    "detail": true,
    "first_seen": 1793785152,
@@ -442,6 +468,7 @@
   "https://huurportaal.nl/listings/2-room-in-the-heart-of-historic-dordrecht-ff67c3": 1795220269,
   "https://huurportaal.nl/listings/2-room-in-the-heart-of-historic-dordrecht-p95cda5": 1795470187,
   "https://huurportaal.nl/listings/3-bedrooms-appartement-surface-area-79m2-p54c758": 1793263966,
+  "https://huurportaal.nl/listings/apartment-at-cederhout-zuid-holland-barendrecht-2994-hc-p6bdaac": 1796319301,
   "https://huurportaal.nl/listings/apartment-at-perengaarde-zuid-holland-hendrik-ido-ambacht-3344-pr-p840edd": 1792476307,
   "https://huurportaal.nl/listings/apartment-at-perengaarde-zuid-holland-hendrik-ido-ambacht-3344-ps-p7548a8": 1795170714,
   "https://huurportaal.nl/listings/apartment-at-perengaarde-zuid-holland-hendrik-ido-ambacht-3344-ps-pb64c14": 1793744643,
@@ -496,6 +523,7 @@
   "https://huurportaal.nl/listings/mvgm-te-huur-adrianapolder-75-barendrecht-p91852d": 1793263966,
   "https://huurportaal.nl/listings/mvgm-te-huur-hofnar-55-rhoon-pf22e97": 1792230133,
   "https://huurportaal.nl/listings/mvgm-te-huur-vivaldistraat-23-oud-beijerland-pf16e35": 1792230133,
+  "https://huurportaal.nl/listings/over-deze-woonruimte-p58796a": 1796319301,
   "https://huurportaal.nl/listings/per-direct-te-huur-pe8e744": 1793785158,
   "https://huurportaal.nl/listings/room-at-dordrecht-p250ba4": 1792146878,
   "https://huurportaal.nl/listings/room-at-dordrecht-p817d47": 1793360705,
@@ -540,8 +568,8 @@
   },
   "Huurportaal": {
    "fouten": 1,
-   "in_plaatsen": 65,
-   "kaarten": 67
+   "in_plaatsen": 64,
+   "kaarten": 66
   },
   "Huurstunt": {
    "fouten": 12,
