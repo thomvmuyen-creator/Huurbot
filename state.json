@@ -1,11 +1,11 @@
 {
  "health": {
   "Directwonen": 0,
-  "HS Makelaars": 8,
+  "HS Makelaars": 9,
   "Huurportaal": 0,
-  "Huurstunt": 106,
+  "Huurstunt": 107,
   "Ikwilhuren.nu": 0,
-  "vb&t": 214
+  "vb&t": 215
  },
  "listings": {
   "https://directwonen.nl/huurwoningen-huren/dordrecht/johan-de-wittstraat/appartement-523564": {
@@ -43,19 +43,6 @@
    "site": "Directwonen",
    "titel": "Schiedam",
    "url": "https://directwonen.nl/verhuren/kamer-schiedam"
-  },
-  "https://huurportaal.nl/listings/2-room-apartment-to-let-in-johan-de-wittstraat-27a-3311-kg-dordrecht-netherlands-pc0ece0": {
-   "detail": true,
-   "first_seen": 1793785158,
-   "img": "https://haywebattachments.blob.core.windows.net/public/2499/4366240/138810938/$xl/image00034.jpeg",
-   "plaats": "dordrecht",
-   "pogingen": 1,
-   "prijs": 1450,
-   "published": 1793769407,
-   "seed": false,
-   "site": "Huurportaal",
-   "titel": "2 Room Apartment To Let In Johan De Wittstraat 27A 3311 Kg Dordrecht Netherlands",
-   "url": "https://huurportaal.nl/listings/2-room-apartment-to-let-in-johan-de-wittstraat-27a-3311-kg-dordrecht-netherlands-pc0ece0"
   },
   "https://huurportaal.nl/listings/2-room-in-the-heart-of-historic-dordrecht-ff67c3": {
    "detail": true,
@@ -200,6 +187,19 @@
    "titel": "Appartement Te Huur",
    "url": "https://huurportaal.nl/listings/appartement-te-huur-p12e88d"
   },
+  "https://huurportaal.nl/listings/appartement-te-huur-p395519": {
+   "detail": true,
+   "first_seen": 1796407235,
+   "img": "https://cloud.funda.nl/tiara-media/494e3402-b107-40e0-85f7-2b314ff623f7/e9cfcbab-b83d-4fa0-959e-1e97267049b6",
+   "plaats": "dordrecht",
+   "pogingen": 1,
+   "prijs": 1543,
+   "published": 1796393019,
+   "seed": false,
+   "site": "Huurportaal",
+   "titel": "Appartement Te Huur",
+   "url": "https://huurportaal.nl/listings/appartement-te-huur-p395519"
+  },
   "https://huurportaal.nl/listings/appartement-te-huur-p5fe3aa": {
    "detail": true,
    "first_seen": 1795024626,
@@ -251,6 +251,19 @@
    "site": "Huurportaal",
    "titel": "Appartement Te Huur",
    "url": "https://huurportaal.nl/listings/appartement-te-huur-p9a4bca"
+  },
+  "https://huurportaal.nl/listings/appartement-te-huur-paccd26": {
+   "detail": true,
+   "first_seen": 1796407241,
+   "img": "https://cloud.funda.nl/tiara-media/7910daca-9bc1-446e-97eb-277e268c7257/2c8bfc3f-ec05-4faa-a85b-69235cee4533",
+   "plaats": "dordrecht",
+   "pogingen": 1,
+   "prijs": 1350,
+   "published": 1796398160,
+   "seed": false,
+   "site": "Huurportaal",
+   "titel": "Appartement Te Huur",
+   "url": "https://huurportaal.nl/listings/appartement-te-huur-paccd26"
   },
   "https://huurportaal.nl/listings/beverwijcksplaats-6d-dordrecht-p71d8e5": {
    "detail": true,
@@ -369,19 +382,6 @@
    "titel": "Over Deze Woonruimte",
    "url": "https://huurportaal.nl/listings/over-deze-woonruimte-p58796a"
   },
-  "https://huurportaal.nl/listings/per-direct-te-huur-pe8e744": {
-   "detail": true,
-   "first_seen": 1793785152,
-   "img": "https://resources.kamernet.nl/image/e49ceab9-91db-4f63-b741-9b89d924a660",
-   "plaats": "dordrecht",
-   "pogingen": 1,
-   "prijs": 1500,
-   "published": 1793721740,
-   "seed": false,
-   "site": "Huurportaal",
-   "titel": "Per Direct Te Huur",
-   "url": "https://huurportaal.nl/listings/per-direct-te-huur-pe8e744"
-  },
   "https://huurportaal.nl/listings/stationsweg-56-dordrecht-pf0fed0": {
    "detail": true,
    "first_seen": 1796375770,
@@ -480,6 +480,7 @@
   "https://huurportaal.nl/listings/appartement-te-huur-p158fdf": 1792683240,
   "https://huurportaal.nl/listings/appartement-te-huur-p17fc35": 1793172497,
   "https://huurportaal.nl/listings/appartement-te-huur-p382516": 1792146878,
+  "https://huurportaal.nl/listings/appartement-te-huur-p395519": 1796407241,
   "https://huurportaal.nl/listings/appartement-te-huur-p3cca26": 1792146878,
   "https://huurportaal.nl/listings/appartement-te-huur-p5fe3aa": 1795024626,
   "https://huurportaal.nl/listings/appartement-te-huur-p7a17a8": 1795170714,
@@ -487,6 +488,7 @@
   "https://huurportaal.nl/listings/appartement-te-huur-p8286bd": 1792578309,
   "https://huurportaal.nl/listings/appartement-te-huur-p9331b3": 1792146878,
   "https://huurportaal.nl/listings/appartement-te-huur-p9a4bca": 1794669347,
+  "https://huurportaal.nl/listings/appartement-te-huur-paccd26": 1796407241,
   "https://huurportaal.nl/listings/appartement-te-huur-pbb00b8": 1792665238,
   "https://huurportaal.nl/listings/appartement-te-huur-pbde6b2": 1793428891,
   "https://huurportaal.nl/listings/appartement-te-huur-ped20d0": 1792683240,
@@ -546,8 +548,8 @@
  "status": {
   "Directwonen": {
    "fouten": 0,
-   "in_plaatsen": 40,
-   "kaarten": 47
+   "in_plaatsen": 41,
+   "kaarten": 45
   },
   "HS Makelaars": {
    "fouten": 1,
@@ -571,9 +573,9 @@
   },
   "_details": {
    "fouten": {},
-   "met_datum": 1,
-   "met_foto": 1,
-   "opgehaald": 1
+   "met_datum": 2,
+   "met_foto": 2,
+   "opgehaald": 2
   },
   "vb&t": {
    "fouten": 0,
