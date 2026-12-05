@@ -1,11 +1,11 @@
 {
  "health": {
   "Directwonen": 0,
-  "HS Makelaars": 9,
+  "HS Makelaars": 10,
   "Huurportaal": 0,
-  "Huurstunt": 107,
+  "Huurstunt": 108,
   "Ikwilhuren.nu": 0,
-  "vb&t": 215
+  "vb&t": 216
  },
  "listings": {
   "https://directwonen.nl/huurwoningen-huren/dordrecht/johan-de-wittstraat/appartement-523564": {
@@ -31,18 +31,6 @@
    "site": "Directwonen",
    "titel": "Rhoon",
    "url": "https://directwonen.nl/verhuren/kamer-rhoon"
-  },
-  "https://directwonen.nl/verhuren/kamer-schiedam": {
-   "detail": true,
-   "first_seen": 1793832346,
-   "img": "https://resources.directwonen.nl/Content/img/tiles.png",
-   "plaats": "oud-beijerland",
-   "pogingen": 2,
-   "prijs": 415,
-   "seed": false,
-   "site": "Directwonen",
-   "titel": "Schiedam",
-   "url": "https://directwonen.nl/verhuren/kamer-schiedam"
   },
   "https://huurportaal.nl/listings/2-room-in-the-heart-of-historic-dordrecht-ff67c3": {
    "detail": true,
@@ -573,9 +561,9 @@
   },
   "_details": {
    "fouten": {},
-   "met_datum": 2,
-   "met_foto": 2,
-   "opgehaald": 2
+   "met_datum": 0,
+   "met_foto": 0,
+   "opgehaald": 0
   },
   "vb&t": {
    "fouten": 0,
