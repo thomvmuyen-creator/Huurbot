@@ -1,25 +1,13 @@
 {
  "health": {
   "Directwonen": 0,
-  "HS Makelaars": 6,
+  "HS Makelaars": 7,
   "Huurportaal": 0,
-  "Huurstunt": 116,
+  "Huurstunt": 117,
   "Ikwilhuren.nu": 0,
-  "vb&t": 224
+  "vb&t": 225
  },
  "listings": {
-  "https://directwonen.nl/huurwoningen-huren/dordrecht/johan-de-wittstraat/appartement-523564": {
-   "detail": true,
-   "first_seen": 1794063061,
-   "img": "https://resources.directwonen.nl/image/a2366206-bf53-4fcc-b8f1-7deb06d6be73",
-   "plaats": "dordrecht",
-   "pogingen": 1,
-   "prijs": 1450,
-   "seed": false,
-   "site": "Directwonen",
-   "titel": "J.d. Wittstraat, Dordrecht",
-   "url": "https://directwonen.nl/huurwoningen-huren/dordrecht/johan-de-wittstraat/appartement-523564"
-  },
   "https://huurportaal.nl/listings/2-room-in-the-heart-of-historic-dordrecht-ff67c3": {
    "detail": true,
    "first_seen": 1795220269,
@@ -71,6 +59,19 @@
    "site": "Huurportaal",
    "titel": "Apartment At Perengaarde Zuid Holland Hendrik Ido Ambacht 3344 Ps",
    "url": "https://huurportaal.nl/listings/apartment-at-perengaarde-zuid-holland-hendrik-ido-ambacht-3344-ps-p7548a8"
+  },
+  "https://huurportaal.nl/listings/apartment-at-perengaarde-zuid-holland-hendrik-ido-ambacht-3344-ps-pf3517d": {
+   "detail": true,
+   "first_seen": 1796694567,
+   "img": "https://cdn.realmark.cloud/marketsuite/media/projects/3953/publicPhotos/8761e961-214a-4563-9ad2-79aac46dd65d/b92ef6f9-fa5e-4a1b-8684-919e13f.webp",
+   "plaats": "hendrik-ido-ambacht",
+   "pogingen": 1,
+   "prijs": 1475,
+   "published": 1796652280,
+   "seed": false,
+   "site": "Huurportaal",
+   "titel": "Apartment At Perengaarde Zuid Holland Hendrik Ido Ambacht 3344 Ps",
+   "url": "https://huurportaal.nl/listings/apartment-at-perengaarde-zuid-holland-hendrik-ido-ambacht-3344-ps-pf3517d"
   },
   "https://huurportaal.nl/listings/apartment-at-zonnedauw-zuid-holland-papendrecht-3353-cz-pc85bf8": {
    "detail": true,
@@ -384,6 +385,19 @@
    "titel": "Stationsweg 56 Dordrecht",
    "url": "https://huurportaal.nl/listings/stationsweg-56-dordrecht-pf0fed0"
   },
+  "https://huurportaal.nl/listings/te-huur-appartement-korte-nieuwstraat-in-dordrecht-p1d931a": {
+   "detail": true,
+   "first_seen": 1796694555,
+   "img": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/b5e41d58-58e1-5143-bcf9-aa613d1e454a/72a2c794-acbf-5fc9-b016-1689a8eb1490?original_uri=https%3A%2F%2Fws01.mediazo.nl%2Fdata%2Fobjects%2F91%2F82565%2F2384386.png&sig=ecd62328c681bd0223c8e964becbd2d58c40f1e38742836f61e9940b01da5960&width=1200&auto=webp",
+   "plaats": "dordrecht",
+   "pogingen": 1,
+   "prijs": 1525,
+   "published": 1796659981,
+   "seed": false,
+   "site": "Huurportaal",
+   "titel": "Te Huur Appartement Korte Nieuwstraat In Dordrecht",
+   "url": "https://huurportaal.nl/listings/te-huur-appartement-korte-nieuwstraat-in-dordrecht-p1d931a"
+  },
   "https://huurportaal.nl/listings/uranuslaan-2-dordrecht-p7d9ae7": {
    "detail": true,
    "first_seen": 1796644871,
@@ -409,6 +423,19 @@
    "site": "Huurportaal",
    "titel": "Woning Te Huur Haringvlietstraat 279 3313Ee Dordrecht",
    "url": "https://huurportaal.nl/listings/woning-te-huur-haringvlietstraat-279-3313ee-dordrecht-p236fcb"
+  },
+  "https://huurportaal.nl/listings/woning-te-huur-p38065f": {
+   "detail": true,
+   "first_seen": 1796694561,
+   "img": "https://cloud.funda.nl/tiara-media/e5532ff3-18c4-4f30-ae72-46d3fc5a6b81/c0bb61e6-ed0e-45cf-8d18-4a7049862f03",
+   "plaats": "oud-beijerland",
+   "pogingen": 1,
+   "prijs": 1600,
+   "published": 1796655809,
+   "seed": false,
+   "site": "Huurportaal",
+   "titel": "Woning Te Huur",
+   "url": "https://huurportaal.nl/listings/woning-te-huur-p38065f"
   },
   "https://huurportaal.nl/listings/woning-te-huur-voorstraat-207a-3311ep-dordrecht-p0fc2e8": {
    "detail": true,
@@ -475,6 +502,7 @@
   "https://huurportaal.nl/listings/apartment-at-perengaarde-zuid-holland-hendrik-ido-ambacht-3344-ps-p7548a8": 1795170714,
   "https://huurportaal.nl/listings/apartment-at-perengaarde-zuid-holland-hendrik-ido-ambacht-3344-ps-pb64c14": 1793744643,
   "https://huurportaal.nl/listings/apartment-at-perengaarde-zuid-holland-hendrik-ido-ambacht-3344-ps-pd8d9cb": 1793959530,
+  "https://huurportaal.nl/listings/apartment-at-perengaarde-zuid-holland-hendrik-ido-ambacht-3344-ps-pf3517d": 1796694567,
   "https://huurportaal.nl/listings/apartment-at-schooldwarsstraat-zuid-holland-papendrecht-3351-at-p4571b5": 1793339666,
   "https://huurportaal.nl/listings/apartment-at-schooldwarsstraat-zuid-holland-papendrecht-3351-at-pd6769d": 1793339666,
   "https://huurportaal.nl/listings/apartment-at-schooldwarsstraat-zuid-holland-papendrecht-3351-at-pef0094": 1793339666,
@@ -542,6 +570,7 @@
   "https://huurportaal.nl/listings/te-huur-appartement-johan-de-wittstraat-in-dordrecht-p243890": 1792146878,
   "https://huurportaal.nl/listings/te-huur-appartement-johan-de-wittstraat-in-dordrecht-p975a1f": 1792146878,
   "https://huurportaal.nl/listings/te-huur-appartement-johan-de-wittstraat-in-dordrecht-pf7319f": 1792716804,
+  "https://huurportaal.nl/listings/te-huur-appartement-korte-nieuwstraat-in-dordrecht-p1d931a": 1796694567,
   "https://huurportaal.nl/listings/te-huur-appartement-octant-91-in-dordrecht-p985884": 1792630276,
   "https://huurportaal.nl/listings/te-huur-appartement-slobbegors-in-oud-beijerland-p1315f4": 1792146878,
   "https://huurportaal.nl/listings/te-huur-appartement-van-beuningenhaven-126-in-barendrecht-pdcb35c": 1792146878,
@@ -553,6 +582,7 @@
   "https://huurportaal.nl/listings/woning-te-huur-nieuwstraat-1c-3311xr-dordrecht-p9719d4": 1793490151,
   "https://huurportaal.nl/listings/woning-te-huur-p065944": 1792683240,
   "https://huurportaal.nl/listings/woning-te-huur-p0e9ce9": 1792146878,
+  "https://huurportaal.nl/listings/woning-te-huur-p38065f": 1796694567,
   "https://huurportaal.nl/listings/woning-te-huur-p4aa1cd": 1792146878,
   "https://huurportaal.nl/listings/woning-te-huur-p7dcba6": 1792146878,
   "https://huurportaal.nl/listings/woning-te-huur-pff44b3": 1792146878,
@@ -568,7 +598,7 @@
   "Directwonen": {
    "fouten": 0,
    "in_plaatsen": 41,
-   "kaarten": 45
+   "kaarten": 47
   },
   "HS Makelaars": {
    "fouten": 1,
@@ -577,8 +607,8 @@
   },
   "Huurportaal": {
    "fouten": 1,
-   "in_plaatsen": 61,
-   "kaarten": 61
+   "in_plaatsen": 63,
+   "kaarten": 63
   },
   "Huurstunt": {
    "fouten": 12,
@@ -592,9 +622,9 @@
   },
   "_details": {
    "fouten": {},
-   "met_datum": 1,
-   "met_foto": 1,
-   "opgehaald": 1
+   "met_datum": 3,
+   "met_foto": 3,
+   "opgehaald": 3
   },
   "vb&t": {
    "fouten": 0,
