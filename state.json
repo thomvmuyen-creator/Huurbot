@@ -1,11 +1,11 @@
 {
  "health": {
   "Directwonen": 0,
-  "HS Makelaars": 8,
+  "HS Makelaars": 9,
   "Huurportaal": 0,
-  "Huurstunt": 118,
+  "Huurstunt": 119,
   "Ikwilhuren.nu": 0,
-  "vb&t": 226
+  "vb&t": 227
  },
  "listings": {
   "https://huurportaal.nl/listings/2-room-in-the-heart-of-historic-dordrecht-ff67c3": {
@@ -411,6 +411,19 @@
    "titel": "Te Huur Appartement Korte Nieuwstraat In Dordrecht",
    "url": "https://huurportaal.nl/listings/te-huur-appartement-korte-nieuwstraat-in-dordrecht-p1d931a"
   },
+  "https://huurportaal.nl/listings/te-huur-appartement-vierwiekenplein-102-b-9-in-oud-beijerland-paa6230": {
+   "detail": true,
+   "first_seen": 1796773152,
+   "img": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/98be473b-1664-5e0d-a18b-9b3b3cbf8e1d/f7ab1533-6507-559c-b3a2-cedadeaa4f66?original_uri=https%3A%2F%2Fd1rf1jwua027xh.cloudfront.net%2Fportfolio_bb59fb2d-7dc9-4642-a224-63e02ea94a23%2Flistings%2Flisting_1eee9704-480a-42c0-9531-d9b8d9fa9f8a%2Fmedia%2Fimage00001.jpg%3FPolicy%3DeyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6ICJodHRwczovL2QxcmYxand1YTAyN3hoLmNsb3VkZnJvbnQubmV0L3BvcnRmb2xpb19iYjU5ZmIyZC03ZGM5LTQ2NDItYTIyNC02M2UwMmVhOTRhMjMvbGlzdGluZ3MvbGlzdGluZ18xZWVlOTcwNC00ODBhLTQyYzAtOTUzMS1kOWI4ZDlmYTlmOGEvbWVkaWEvaW1hZ2UwMDAwMS5qcGciLCAiQ29uZGl0aW9uIjogeyJEYXRlTGVzc1RoYW4iOiB7IkFXUzpFcG9jaFRpbWUiOiAyMTQ3NDgzNjQ3fX19XX0%253D%26Signature%3DF1XNzpuG4F2OmWgbrNijYymmXS%252FeEmrO8FTMT2mOEBzwmztKO17BIuKzOx4q%252FUoEiUPS8fEjq05YU2cDTIekyxUFdwZJSnj2s%252FsjSM94TSrlRplXUJqNF2JmhFnJR%252FGq%252BdRK43BnQhEVFMi8d0mJDRuN9eGCQXUHfJOFk%252F4x9hcv9vgmuboWaNX6sZ%252Fq0HWl9uMTNOQhFi77bwEyFNMvBCWyd9n58EPWyflQb5sDQyCVVMUzKs47DXBSFxGAPdB%252ButI6KqTzKjXSjwqgLQTGLWC4knKuB93MWNkZXDJAvkIlNDTbIfi2j1vNND%252FlOjNagNV7YDNe%252BSh3CXm%252FtYBa%252Fw%253D%253D%26Key-Pair-Id%3DK194587S03REZY&sig=2764eac0247b3e6952ffe695d7ead3727a15d5e7065797fe902998fb0296fc76&width=1200&auto=webp",
+   "plaats": "oud-beijerland",
+   "pogingen": 1,
+   "prijs": 1495,
+   "published": 1796747339,
+   "seed": false,
+   "site": "Huurportaal",
+   "titel": "Te Huur Appartement Vierwiekenplein 102 B 9 In Oud Beijerland",
+   "url": "https://huurportaal.nl/listings/te-huur-appartement-vierwiekenplein-102-b-9-in-oud-beijerland-paa6230"
+  },
   "https://huurportaal.nl/listings/uranuslaan-2-dordrecht-p7d9ae7": {
    "detail": true,
    "first_seen": 1796644871,
@@ -589,6 +602,7 @@
   "https://huurportaal.nl/listings/te-huur-appartement-slobbegors-in-oud-beijerland-p1315f4": 1792146878,
   "https://huurportaal.nl/listings/te-huur-appartement-van-beuningenhaven-126-in-barendrecht-pdcb35c": 1792146878,
   "https://huurportaal.nl/listings/te-huur-appartement-van-beuningenhaven-79-in-barendrecht-p4f0d5e": 1792146878,
+  "https://huurportaal.nl/listings/te-huur-appartement-vierwiekenplein-102-b-9-in-oud-beijerland-paa6230": 1796773152,
   "https://huurportaal.nl/listings/te-huur-schapenburg-6-barendrecht-vivantus-verhuur-p8a7491": 1792146878,
   "https://huurportaal.nl/listings/te-huur-sneekermeer-3-barendrecht-vivantus-verhuur-p124bf7": 1792146878,
   "https://huurportaal.nl/listings/uranuslaan-2-dordrecht-p7d9ae7": 1796644871,
@@ -611,8 +625,8 @@
  "status": {
   "Directwonen": {
    "fouten": 0,
-   "in_plaatsen": 32,
-   "kaarten": 38
+   "in_plaatsen": 31,
+   "kaarten": 40
   },
   "HS Makelaars": {
    "fouten": 1,
@@ -621,8 +635,8 @@
   },
   "Huurportaal": {
    "fouten": 1,
-   "in_plaatsen": 64,
-   "kaarten": 64
+   "in_plaatsen": 67,
+   "kaarten": 67
   },
   "Huurstunt": {
    "fouten": 12,
