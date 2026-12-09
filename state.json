@@ -1,11 +1,11 @@
 {
  "health": {
   "Directwonen": 0,
-  "HS Makelaars": 9,
+  "HS Makelaars": 10,
   "Huurportaal": 0,
-  "Huurstunt": 119,
+  "Huurstunt": 120,
   "Ikwilhuren.nu": 0,
-  "vb&t": 227
+  "vb&t": 228
  },
  "listings": {
   "https://huurportaal.nl/listings/2-room-in-the-heart-of-historic-dordrecht-ff67c3": {
@@ -333,6 +333,19 @@
    "titel": "Lijnbaan 185 Dordrecht",
    "url": "https://huurportaal.nl/listings/lijnbaan-185-dordrecht-p5432d0"
   },
+  "https://huurportaal.nl/listings/lijnbaan-203-dordrecht-p8aff00": {
+   "detail": true,
+   "first_seen": 1796802875,
+   "img": "https://nmgwonen.nl/wp-content/uploads/sites/3/eyemove/wonen/34.792.347/woningfotos-7-5-9-3-75939571_03.jpg",
+   "plaats": "dordrecht",
+   "pogingen": 1,
+   "prijs": 1250,
+   "published": 1796781960,
+   "seed": false,
+   "site": "Huurportaal",
+   "titel": "Lijnbaan 203 Dordrecht",
+   "url": "https://huurportaal.nl/listings/lijnbaan-203-dordrecht-p8aff00"
+  },
   "https://huurportaal.nl/listings/lijnbaan-227-dordrecht-p39bf81": {
    "detail": true,
    "first_seen": 1795096101,
@@ -397,6 +410,19 @@
    "site": "Huurportaal",
    "titel": "Stationsweg 56 Dordrecht",
    "url": "https://huurportaal.nl/listings/stationsweg-56-dordrecht-pf0fed0"
+  },
+  "https://huurportaal.nl/listings/te-huur-appartement-henri-polakstraat-156-in-dordrecht-p288683": {
+   "detail": true,
+   "first_seen": 1796802881,
+   "img": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/c4b243bd-9cc3-5689-b88b-e81c2618c39f/7bb44b43-9c92-51b0-9214-c60d24e6be84?original_uri=https%3A%2F%2Fcdn.prd.osre.eu%2F81c42f8e-3c0a-4179-84bf-46a8af3d1d92%2F2fef6a35-e0e2-451e-9444-125643c15a0b%2F8e4e9b42-389f-4515-b3b4-4ffdf8dd1554&sig=55fcaf65623248f23ff9d0892e1b4600657bcec46711c95248df5097911d5e41&width=1200&auto=webp",
+   "plaats": "dordrecht",
+   "pogingen": 1,
+   "prijs": 1516,
+   "published": 1796747339,
+   "seed": false,
+   "site": "Huurportaal",
+   "titel": "Te Huur Appartement Henri Polakstraat 156 In Dordrecht",
+   "url": "https://huurportaal.nl/listings/te-huur-appartement-henri-polakstraat-156-in-dordrecht-p288683"
   },
   "https://huurportaal.nl/listings/te-huur-appartement-korte-nieuwstraat-in-dordrecht-p1d931a": {
    "detail": true,
@@ -576,6 +602,7 @@
   "https://huurportaal.nl/listings/korte-nieuwstraat-dordrecht-p2f2886": 1796732671,
   "https://huurportaal.nl/listings/leeuwarden-tesselschadestraat-1-a-p48d297": 1794487417,
   "https://huurportaal.nl/listings/lijnbaan-185-dordrecht-p5432d0": 1795498370,
+  "https://huurportaal.nl/listings/lijnbaan-203-dordrecht-p8aff00": 1796802881,
   "https://huurportaal.nl/listings/lijnbaan-227-dordrecht-p39bf81": 1795096101,
   "https://huurportaal.nl/listings/liv-residential-woning-van-beuningenhaven-126-2993ej-barendrecht-in-barendrecht-barendrecht-p771b21": 1792146878,
   "https://huurportaal.nl/listings/liv-residential-woning-van-beuningenhaven-79-2993ej-barendrecht-in-barendrecht-barendrecht-pc2deb4": 1794257112,
@@ -590,6 +617,7 @@
   "https://huurportaal.nl/listings/room-at-dordrecht-p817d47": 1793360705,
   "https://huurportaal.nl/listings/stationsweg-56-dordrecht-pf0fed0": 1796375770,
   "https://huurportaal.nl/listings/te-huur-appartement-grote-spuistraat-in-dordrecht-p9e370f": 1793744643,
+  "https://huurportaal.nl/listings/te-huur-appartement-henri-polakstraat-156-in-dordrecht-p288683": 1796802881,
   "https://huurportaal.nl/listings/te-huur-appartement-hooftstraat-137-in-dordrecht-pecfe6f": 1793127255,
   "https://huurportaal.nl/listings/te-huur-appartement-jan-van-der-heydenstraat-in-hendrik-ido-ambacht-pe7760c": 1792146878,
   "https://huurportaal.nl/listings/te-huur-appartement-johan-de-wittstraat-in-dordrecht-p068d6d": 1792146878,
@@ -650,9 +678,9 @@
   },
   "_details": {
    "fouten": {},
-   "met_datum": 1,
-   "met_foto": 1,
-   "opgehaald": 1
+   "met_datum": 2,
+   "met_foto": 2,
+   "opgehaald": 2
   },
   "vb&t": {
    "fouten": 0,
