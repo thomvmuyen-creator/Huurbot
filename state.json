@@ -1,11 +1,11 @@
 {
  "health": {
   "Directwonen": 0,
-  "HS Makelaars": 10,
+  "HS Makelaars": 11,
   "Huurportaal": 0,
-  "Huurstunt": 120,
+  "Huurstunt": 121,
   "Ikwilhuren.nu": 0,
-  "vb&t": 228
+  "vb&t": 229
  },
  "listings": {
   "https://huurportaal.nl/listings/2-room-in-the-heart-of-historic-dordrecht-ff67c3": {
@@ -359,19 +359,6 @@
    "titel": "Lijnbaan 227 Dordrecht",
    "url": "https://huurportaal.nl/listings/lijnbaan-227-dordrecht-p39bf81"
   },
-  "https://huurportaal.nl/listings/liv-residential-woning-van-beuningenhaven-79-2993ej-barendrecht-in-barendrecht-barendrecht-pc2deb4": {
-   "detail": true,
-   "first_seen": 1794257112,
-   "img": "https://livresidential.ams3.digitaloceanspaces.com/production/properties/52072/responsive-images/6063049ee854b5e9e7e7d904bf2a2c726642d3ef384934b95635f53cc3860239___media_library_original_1200_800.jpg",
-   "plaats": "barendrecht",
-   "pogingen": 1,
-   "prijs": 1550,
-   "published": 1794222147,
-   "seed": false,
-   "site": "Huurportaal",
-   "titel": "Liv Residential Woning Van Beuningenhaven 79 2993Ej Barendrecht In Barendrecht Barendrecht",
-   "url": "https://huurportaal.nl/listings/liv-residential-woning-van-beuningenhaven-79-2993ej-barendrecht-in-barendrecht-barendrecht-pc2deb4"
-  },
   "https://huurportaal.nl/listings/mvgm-te-huur-schumannstraat-1-oud-beijerland-p289116": {
    "detail": true,
    "first_seen": 1796491654,
@@ -410,6 +397,19 @@
    "site": "Huurportaal",
    "titel": "Stationsweg 56 Dordrecht",
    "url": "https://huurportaal.nl/listings/stationsweg-56-dordrecht-pf0fed0"
+  },
+  "https://huurportaal.nl/listings/studio-studio-surface-area-25m2-available-from-2027-01-09-pc1baa6": {
+   "detail": true,
+   "first_seen": 1796856635,
+   "img": "https://resources.kamernet.nl/image/50b62cbf-769c-4402-8302-8291e18f34b2",
+   "plaats": "barendrecht",
+   "pogingen": 1,
+   "prijs": 750,
+   "published": 1796828659,
+   "seed": false,
+   "site": "Huurportaal",
+   "titel": "Studio Studio Surface Area 25M2 Available From 2027 01 09",
+   "url": "https://huurportaal.nl/listings/studio-studio-surface-area-25m2-available-from-2027-01-09-pc1baa6"
   },
   "https://huurportaal.nl/listings/te-huur-appartement-henri-polakstraat-156-in-dordrecht-p288683": {
    "detail": true,
@@ -475,6 +475,19 @@
    "site": "Huurportaal",
    "titel": "Woning Te Huur Haringvlietstraat 279 3313Ee Dordrecht",
    "url": "https://huurportaal.nl/listings/woning-te-huur-haringvlietstraat-279-3313ee-dordrecht-p236fcb"
+  },
+  "https://huurportaal.nl/listings/woning-te-huur-p2eadd6": {
+   "detail": true,
+   "first_seen": 1796856629,
+   "img": "https://cloud.funda.nl/tiara-media/d86d5a86-de02-4246-a792-ee674a537e4c/03a042a9-3742-4874-b29e-966d2dd0dbc8",
+   "plaats": "dordrecht",
+   "pogingen": 1,
+   "prijs": 1590,
+   "published": 1796804001,
+   "seed": false,
+   "site": "Huurportaal",
+   "titel": "Woning Te Huur",
+   "url": "https://huurportaal.nl/listings/woning-te-huur-p2eadd6"
   },
   "https://huurportaal.nl/listings/woning-te-huur-p38065f": {
    "detail": true,
@@ -616,6 +629,7 @@
   "https://huurportaal.nl/listings/room-at-dordrecht-p250ba4": 1792146878,
   "https://huurportaal.nl/listings/room-at-dordrecht-p817d47": 1793360705,
   "https://huurportaal.nl/listings/stationsweg-56-dordrecht-pf0fed0": 1796375770,
+  "https://huurportaal.nl/listings/studio-studio-surface-area-25m2-available-from-2027-01-09-pc1baa6": 1796856635,
   "https://huurportaal.nl/listings/te-huur-appartement-grote-spuistraat-in-dordrecht-p9e370f": 1793744643,
   "https://huurportaal.nl/listings/te-huur-appartement-henri-polakstraat-156-in-dordrecht-p288683": 1796802881,
   "https://huurportaal.nl/listings/te-huur-appartement-hooftstraat-137-in-dordrecht-pecfe6f": 1793127255,
@@ -638,6 +652,7 @@
   "https://huurportaal.nl/listings/woning-te-huur-nieuwstraat-1c-3311xr-dordrecht-p9719d4": 1793490151,
   "https://huurportaal.nl/listings/woning-te-huur-p065944": 1792683240,
   "https://huurportaal.nl/listings/woning-te-huur-p0e9ce9": 1792146878,
+  "https://huurportaal.nl/listings/woning-te-huur-p2eadd6": 1796856635,
   "https://huurportaal.nl/listings/woning-te-huur-p38065f": 1796694567,
   "https://huurportaal.nl/listings/woning-te-huur-p4aa1cd": 1792146878,
   "https://huurportaal.nl/listings/woning-te-huur-p7dcba6": 1792146878,
@@ -653,8 +668,8 @@
  "status": {
   "Directwonen": {
    "fouten": 0,
-   "in_plaatsen": 31,
-   "kaarten": 40
+   "in_plaatsen": 29,
+   "kaarten": 38
   },
   "HS Makelaars": {
    "fouten": 1,
@@ -663,8 +678,8 @@
   },
   "Huurportaal": {
    "fouten": 1,
-   "in_plaatsen": 67,
-   "kaarten": 67
+   "in_plaatsen": 70,
+   "kaarten": 70
   },
   "Huurstunt": {
    "fouten": 12,
