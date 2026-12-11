@@ -1,13 +1,25 @@
 {
  "health": {
   "Directwonen": 0,
-  "HS Makelaars": 1,
+  "HS Makelaars": 2,
   "Huurportaal": 0,
-  "Huurstunt": 123,
+  "Huurstunt": 124,
   "Ikwilhuren.nu": 0,
-  "vb&t": 231
+  "vb&t": 232
  },
  "listings": {
+  "https://directwonen.nl/huurwoningen-huren/dordrecht/henri-polakstraat/appartement-525057": {
+   "detail": true,
+   "first_seen": 1797020671,
+   "img": "https://resources.directwonen.nl/image/22cd035d-e5d5-4c8f-a09f-f9a42da8f223",
+   "plaats": "dordrecht",
+   "pogingen": 1,
+   "prijs": 1516,
+   "seed": false,
+   "site": "Directwonen",
+   "titel": "H. Polakstraat, Dordrecht",
+   "url": "https://directwonen.nl/huurwoningen-huren/dordrecht/henri-polakstraat/appartement-525057"
+  },
   "https://directwonen.nl/huurwoningen-huren/dordrecht/korte-nieuwstraat/appartement-524959": {
    "detail": true,
    "first_seen": 1796961480,
@@ -124,19 +136,6 @@
    "titel": "Apartment For Rent At Mauritsstraat Netherlands",
    "url": "https://huurportaal.nl/listings/apartment-for-rent-at-mauritsstraat-netherlands-p45cf46"
   },
-  "https://huurportaal.nl/listings/apartment-for-rent-at-voorstraat-netherlands-p8a9165": {
-   "detail": true,
-   "first_seen": 1794390966,
-   "img": "https://d1rf1jwua027xh.cloudfront.net/portfolio_e8d39874-c3d7-4771-ad5e-6bebe8a23af6/listings/listing_ba620611-11d1-4851-aa62-fe70d150562a/media/IMG_0719.jpg?Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6ICJodHRwczovL2QxcmYxand1YTAyN3hoLmNsb3VkZnJvbnQubmV0L3BvcnRmb2xpb19lOGQzOTg3NC1jM2Q3LTQ3NzEtYWQ1ZS02YmViZThhMjNhZjYvbGlzdGluZ3MvbGlzdGluZ19iYTYyMDYxMS0xMWQxLTQ4NTEtYWE2Mi1mZTcwZDE1MDU2MmEvbWVkaWEvSU1HXzA3MTkuanBnIiwgIkNvbmRpdGlvbiI6IHsiRGF0ZUxlc3NUaGFuIjogeyJBV1M6RXBvY2hUaW1lIjogMjE0NzQ4MzY0N319fV19&Signature=Db%2Bo2X5IAL3x1ZTVBIBY3M7gYlrTRu2hEyfAeDrtNhHT4cFnR0eJeyuh9N9ztM64POwXSHQ%2Bet%2FhrA50EvfmNgcbMy%2F874rKE0py3Y%2Ff8zz%2BpbqcEEr5SMBhRkv1ZfuTT%2FYVNzvO%2BZLvSpxKv4HQLpvyfy%2FRni19C2b1HOniRaghDZ%2FzYL4AMrqv2et0l70fL7FFjiOBuC9FEl%2Btimz8SQacbM1oaXoOy8ZG0IMso%2FxQjI%2Fj9UlNBb6d9IG0P92byx%2BI3zmuYNgnAIKGD%2F0JwJ5Wqcaiee0iHVZxxSl5Gl46u4B5AN3CgtRf2u8k711M1RGLWXfK0TiPPAQYP1ICdg%3D%3D&Key-Pair-Id=K194587S03REZY",
-   "plaats": "dordrecht",
-   "pogingen": 1,
-   "prijs": 960,
-   "published": 1794374292,
-   "seed": false,
-   "site": "Huurportaal",
-   "titel": "Apartment For Rent At Voorstraat Netherlands",
-   "url": "https://huurportaal.nl/listings/apartment-for-rent-at-voorstraat-netherlands-p8a9165"
-  },
   "https://huurportaal.nl/listings/apartment-for-rent-in-dordrecht-lenghengang-24-netherlands-pe2e93a": {
    "detail": true,
    "first_seen": 1796491648,
@@ -240,6 +239,19 @@
    "site": "Huurportaal",
    "titel": "Appartement Te Huur",
    "url": "https://huurportaal.nl/listings/appartement-te-huur-p9a4bca"
+  },
+  "https://huurportaal.nl/listings/appartement-te-huur-p9f1e5c": {
+   "detail": true,
+   "first_seen": 1797020676,
+   "img": "https://cloud.funda.nl/tiara-media/6a24b20f-2eb5-4abb-9ce5-cbdcc9640a36/13ce0830-70d7-496e-910e-9a7a3117f4b7",
+   "plaats": "oud-beijerland",
+   "pogingen": 1,
+   "prijs": 1495,
+   "published": 1797014874,
+   "seed": false,
+   "site": "Huurportaal",
+   "titel": "Appartement Te Huur",
+   "url": "https://huurportaal.nl/listings/appartement-te-huur-p9f1e5c"
   },
   "https://huurportaal.nl/listings/appartement-te-huur-paccd26": {
    "detail": true,
@@ -410,6 +422,19 @@
    "titel": "Over Deze Woonruimte",
    "url": "https://huurportaal.nl/listings/over-deze-woonruimte-p58796a"
   },
+  "https://huurportaal.nl/listings/room-at-dordrecht-p6b804e": {
+   "detail": true,
+   "first_seen": 1797020670,
+   "img": "https://static.homesearch.nl/photos/137480306-94622.jpg",
+   "plaats": "dordrecht",
+   "pogingen": 1,
+   "prijs": 780,
+   "published": 1796965677,
+   "seed": false,
+   "site": "Huurportaal",
+   "titel": "Room At Dordrecht",
+   "url": "https://huurportaal.nl/listings/room-at-dordrecht-p6b804e"
+  },
   "https://huurportaal.nl/listings/stationsweg-56-dordrecht-pf0fed0": {
    "detail": true,
    "first_seen": 1796375770,
@@ -548,6 +573,7 @@
   "https://directwonen.nl/huurwoningen-huren/barendrecht/avenue-carre/appartement-520080": 1792146878,
   "https://directwonen.nl/huurwoningen-huren/dordrecht/achterhakkers/appartement-520873": 1792146878,
   "https://directwonen.nl/huurwoningen-huren/dordrecht/hellingen/kamer-522301": 1793565511,
+  "https://directwonen.nl/huurwoningen-huren/dordrecht/henri-polakstraat/appartement-525057": 1797020676,
   "https://directwonen.nl/huurwoningen-huren/dordrecht/hooftstraat/appartement-522200": 1793380484,
   "https://directwonen.nl/huurwoningen-huren/dordrecht/johan-de-wittstraat/appartement-521739": 1792173976,
   "https://directwonen.nl/huurwoningen-huren/dordrecht/johan-de-wittstraat/appartement-521741": 1792173976,
@@ -624,6 +650,7 @@
   "https://huurportaal.nl/listings/appartement-te-huur-p8286bd": 1792578309,
   "https://huurportaal.nl/listings/appartement-te-huur-p9331b3": 1792146878,
   "https://huurportaal.nl/listings/appartement-te-huur-p9a4bca": 1794669347,
+  "https://huurportaal.nl/listings/appartement-te-huur-p9f1e5c": 1797020676,
   "https://huurportaal.nl/listings/appartement-te-huur-paccd26": 1796407241,
   "https://huurportaal.nl/listings/appartement-te-huur-pbb00b8": 1792665238,
   "https://huurportaal.nl/listings/appartement-te-huur-pbde6b2": 1793428891,
@@ -655,6 +682,7 @@
   "https://huurportaal.nl/listings/over-deze-woonruimte-p58796a": 1796319301,
   "https://huurportaal.nl/listings/per-direct-te-huur-pe8e744": 1793785158,
   "https://huurportaal.nl/listings/room-at-dordrecht-p250ba4": 1792146878,
+  "https://huurportaal.nl/listings/room-at-dordrecht-p6b804e": 1797020676,
   "https://huurportaal.nl/listings/room-at-dordrecht-p817d47": 1793360705,
   "https://huurportaal.nl/listings/stationsweg-56-dordrecht-pf0fed0": 1796375770,
   "https://huurportaal.nl/listings/studio-studio-surface-area-25m2-available-from-2027-01-09-pc1baa6": 1796856635,
@@ -696,8 +724,8 @@
  "status": {
   "Directwonen": {
    "fouten": 0,
-   "in_plaatsen": 31,
-   "kaarten": 38
+   "in_plaatsen": 35,
+   "kaarten": 40
   },
   "HS Makelaars": {
    "fouten": 1,
@@ -721,9 +749,9 @@
   },
   "_details": {
    "fouten": {},
-   "met_datum": 1,
-   "met_foto": 2,
-   "opgehaald": 2
+   "met_datum": 2,
+   "met_foto": 3,
+   "opgehaald": 3
   },
   "vb&t": {
    "fouten": 0,
