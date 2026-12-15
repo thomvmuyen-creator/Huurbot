@@ -1,11 +1,11 @@
 {
  "health": {
   "Directwonen": 0,
-  "HS Makelaars": 6,
+  "HS Makelaars": 7,
   "Huurportaal": 0,
-  "Huurstunt": 128,
+  "Huurstunt": 129,
   "Ikwilhuren.nu": 0,
-  "vb&t": 236
+  "vb&t": 237
  },
  "listings": {
   "https://directwonen.nl/huurwoningen-huren/dordrecht/henri-polakstraat/appartement-525057": {
@@ -226,19 +226,6 @@
    "site": "Huurportaal",
    "titel": "Appartement Te Huur",
    "url": "https://huurportaal.nl/listings/appartement-te-huur-p7a17a8"
-  },
-  "https://huurportaal.nl/listings/appartement-te-huur-p9a4bca": {
-   "detail": true,
-   "first_seen": 1794669347,
-   "img": "https://cloud.funda.nl/tiara-media/5e59a85b-5015-4d1d-afcd-e4fee98e99b9/2edde1df-f56c-4e7b-9981-52b51752dc08",
-   "plaats": "zwijndrecht",
-   "pogingen": 1,
-   "prijs": 1500,
-   "published": 1794661369,
-   "seed": false,
-   "site": "Huurportaal",
-   "titel": "Appartement Te Huur",
-   "url": "https://huurportaal.nl/listings/appartement-te-huur-p9a4bca"
   },
   "https://huurportaal.nl/listings/appartement-te-huur-p9f1e5c": {
    "detail": true,
@@ -725,7 +712,7 @@
  "status": {
   "Directwonen": {
    "fouten": 0,
-   "in_plaatsen": 35,
+   "in_plaatsen": 37,
    "kaarten": 40
   },
   "HS Makelaars": {
@@ -755,7 +742,7 @@
    "opgehaald": 0
   },
   "vb&t": {
-   "fouten": 5,
+   "fouten": 0,
    "in_plaatsen": 0,
    "kaarten": 0
   }
