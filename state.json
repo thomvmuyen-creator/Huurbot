@@ -1,11 +1,11 @@
 {
  "health": {
   "Directwonen": 0,
-  "HS Makelaars": 7,
+  "HS Makelaars": 8,
   "Huurportaal": 0,
-  "Huurstunt": 129,
+  "Huurstunt": 130,
   "Ikwilhuren.nu": 0,
-  "vb&t": 237
+  "vb&t": 238
  },
  "listings": {
   "https://directwonen.nl/huurwoningen-huren/dordrecht/henri-polakstraat/appartement-525057": {
@@ -551,6 +551,19 @@
    "site": "Huurportaal",
    "titel": "Woning Te Huur Voorstraat 207A 3311Ep Dordrecht",
    "url": "https://huurportaal.nl/listings/woning-te-huur-voorstraat-207a-3311ep-dordrecht-p0fc2e8"
+  },
+  "https://huurportaal.nl/listings/wordt-jij-onze-nieuwe-huisgenoot-p8d3b8a": {
+   "detail": true,
+   "first_seen": 1797370406,
+   "img": "https://resources.kamernet.nl/image/a9041866-da38-4a0d-b84d-b93259992571",
+   "plaats": "dordrecht",
+   "pogingen": 1,
+   "prijs": 440,
+   "published": 1797293015,
+   "seed": false,
+   "site": "Huurportaal",
+   "titel": "Wordt Jij Onze Nieuwe Huisgenoot",
+   "url": "https://huurportaal.nl/listings/wordt-jij-onze-nieuwe-huisgenoot-p8d3b8a"
   }
  },
  "seen": {
@@ -704,6 +717,7 @@
   "https://huurportaal.nl/listings/woning-te-huur-sisarijs-of-sarisgang-45b-3311ne-dordrecht-p9f48e5": 1792146878,
   "https://huurportaal.nl/listings/woning-te-huur-voorstraat-207a-3311ep-dordrecht-p0fc2e8": 1795778003,
   "https://huurportaal.nl/listings/woonruimte-centrum-dordrecht-pa5de1e": 1792490908,
+  "https://huurportaal.nl/listings/wordt-jij-onze-nieuwe-huisgenoot-p8d3b8a": 1797370406,
   "https://www.huurstunt.nl/appartement/huren/in/dordrecht/hooftstraat/gJkpk": 1793127255,
   "https://www.huurstunt.nl/appartement/huren/in/dordrecht/johan-de-wittstraat/g2nOW": 1792146878,
   "https://www.huurstunt.nl/appartement/huren/in/dordrecht/johan-de-wittstraat/g96ig": 1792146878,
@@ -713,7 +727,7 @@
   "Directwonen": {
    "fouten": 0,
    "in_plaatsen": 37,
-   "kaarten": 40
+   "kaarten": 42
   },
   "HS Makelaars": {
    "fouten": 1,
@@ -722,8 +736,8 @@
   },
   "Huurportaal": {
    "fouten": 1,
-   "in_plaatsen": 69,
-   "kaarten": 69
+   "in_plaatsen": 67,
+   "kaarten": 67
   },
   "Huurstunt": {
    "fouten": 12,
@@ -737,9 +751,9 @@
   },
   "_details": {
    "fouten": {},
-   "met_datum": 0,
-   "met_foto": 0,
-   "opgehaald": 0
+   "met_datum": 1,
+   "met_foto": 1,
+   "opgehaald": 1
   },
   "vb&t": {
    "fouten": 0,
