@@ -1,11 +1,11 @@
 {
  "health": {
   "Directwonen": 0,
-  "HS Makelaars": 17,
+  "HS Makelaars": 18,
   "Huurportaal": 0,
-  "Huurstunt": 139,
+  "Huurstunt": 140,
   "Ikwilhuren.nu": 0,
-  "vb&t": 247
+  "vb&t": 248
  },
  "listings": {
   "https://directwonen.nl/huurwoningen-huren/dordrecht/henri-polakstraat/appartement-525057": {
@@ -279,19 +279,6 @@
    "titel": "Huurwoning Alblasserdam",
    "url": "https://huurportaal.nl/listings/huurwoning-alblasserdam-p05d3fc"
   },
-  "https://huurportaal.nl/listings/huurwoning-papendrecht-paf6e29": {
-   "detail": true,
-   "first_seen": 1794992715,
-   "img": "https://www.gapph.nl/images/woonruimte/tijdelijke-huurwoning-papendrecht-1937-20428-800.jpg",
-   "plaats": "papendrecht",
-   "pogingen": 1,
-   "prijs": 669,
-   "published": 1794980018,
-   "seed": false,
-   "site": "Huurportaal",
-   "titel": "Huurwoning Papendrecht",
-   "url": "https://huurportaal.nl/listings/huurwoning-papendrecht-paf6e29"
-  },
   "https://huurportaal.nl/listings/huurwoning-ridderkerk-p619c35": {
    "detail": true,
    "first_seen": 1797578230,
@@ -513,6 +500,19 @@
    "titel": "Te Huur Appartement Vierwiekenplein 102 B 9 In Oud Beijerland",
    "url": "https://huurportaal.nl/listings/te-huur-appartement-vierwiekenplein-102-b-9-in-oud-beijerland-paa6230"
   },
+  "https://huurportaal.nl/listings/te-huur-appartement-visstraat-in-dordrecht-p9fbacc": {
+   "detail": true,
+   "first_seen": 1797602181,
+   "img": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/4febac1d-2912-5c52-9715-7ec503a96f00/53b42d7c-128b-50ec-b282-41cd77a748eb?original_uri=https%3A%2F%2Fpararius-office-prod.global.ssl.fastly.net%2F10643%2Ffiles%2Fphotos%2Foriginals%2Fa896223695c6d10234d628db341044df0320c4cb1355931329977feb7d5e2864.jpg&sig=4ba2c8e30a5ac73207285158516b559c0a1c973f6b34ba2a6bc40a575fd5d06a&width=1200&auto=webp",
+   "plaats": "dordrecht",
+   "pogingen": 1,
+   "prijs": 1250,
+   "published": 1797578171,
+   "seed": false,
+   "site": "Huurportaal",
+   "titel": "Te Huur Appartement Visstraat In Dordrecht",
+   "url": "https://huurportaal.nl/listings/te-huur-appartement-visstraat-in-dordrecht-p9fbacc"
+  },
   "https://huurportaal.nl/listings/uranuslaan-2-dordrecht-p7d9ae7": {
    "detail": true,
    "first_seen": 1796644871,
@@ -731,6 +731,7 @@
   "https://huurportaal.nl/listings/te-huur-appartement-van-beuningenhaven-126-in-barendrecht-pdcb35c": 1792146878,
   "https://huurportaal.nl/listings/te-huur-appartement-van-beuningenhaven-79-in-barendrecht-p4f0d5e": 1792146878,
   "https://huurportaal.nl/listings/te-huur-appartement-vierwiekenplein-102-b-9-in-oud-beijerland-paa6230": 1796773152,
+  "https://huurportaal.nl/listings/te-huur-appartement-visstraat-in-dordrecht-p9fbacc": 1797602181,
   "https://huurportaal.nl/listings/te-huur-schapenburg-6-barendrecht-vivantus-verhuur-p8a7491": 1792146878,
   "https://huurportaal.nl/listings/te-huur-sneekermeer-3-barendrecht-vivantus-verhuur-p124bf7": 1792146878,
   "https://huurportaal.nl/listings/uranuslaan-2-dordrecht-p7d9ae7": 1796644871,
@@ -755,8 +756,8 @@
  "status": {
   "Directwonen": {
    "fouten": 0,
-   "in_plaatsen": 35,
-   "kaarten": 44
+   "in_plaatsen": 37,
+   "kaarten": 45
   },
   "HS Makelaars": {
    "fouten": 1,
@@ -765,8 +766,8 @@
   },
   "Huurportaal": {
    "fouten": 1,
-   "in_plaatsen": 68,
-   "kaarten": 68
+   "in_plaatsen": 67,
+   "kaarten": 67
   },
   "Huurstunt": {
    "fouten": 12,
@@ -780,9 +781,9 @@
   },
   "_details": {
    "fouten": {},
-   "met_datum": 2,
-   "met_foto": 2,
-   "opgehaald": 2
+   "met_datum": 1,
+   "met_foto": 1,
+   "opgehaald": 1
   },
   "vb&t": {
    "fouten": 0,
