@@ -1,11 +1,11 @@
 {
  "health": {
   "Directwonen": 0,
-  "HS Makelaars": 23,
+  "HS Makelaars": 24,
   "Huurportaal": 0,
-  "Huurstunt": 145,
+  "Huurstunt": 146,
   "Ikwilhuren.nu": 0,
-  "vb&t": 253
+  "vb&t": 254
  },
  "listings": {
   "https://directwonen.nl/huurwoningen-huren/dordrecht/henri-polakstraat/appartement-525057": {
@@ -369,19 +369,6 @@
    "site": "Huurportaal",
    "titel": "Lijnbaan 217 Dordrecht",
    "url": "https://huurportaal.nl/listings/lijnbaan-217-dordrecht-p493fa7"
-  },
-  "https://huurportaal.nl/listings/lijnbaan-227-dordrecht-p39bf81": {
-   "detail": true,
-   "first_seen": 1795096101,
-   "img": "https://nmgwonen.nl/wp-content/uploads/sites/3/eyemove/wonen/34.792.360/woningfotos-9-4-5-3-94532893_volt2.jpg",
-   "plaats": "dordrecht",
-   "pogingen": 1,
-   "prijs": 1139,
-   "published": 1795065452,
-   "seed": false,
-   "site": "Huurportaal",
-   "titel": "Lijnbaan 227 Dordrecht",
-   "url": "https://huurportaal.nl/listings/lijnbaan-227-dordrecht-p39bf81"
   },
   "https://huurportaal.nl/listings/mvgm-te-huur-schumannstraat-1-oud-beijerland-p289116": {
    "detail": true,
