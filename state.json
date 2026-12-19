@@ -1,11 +1,11 @@
 {
  "health": {
   "Directwonen": 0,
-  "HS Makelaars": 21,
+  "HS Makelaars": 22,
   "Huurportaal": 0,
-  "Huurstunt": 143,
+  "Huurstunt": 144,
   "Ikwilhuren.nu": 0,
-  "vb&t": 251
+  "vb&t": 252
  },
  "listings": {
   "https://directwonen.nl/huurwoningen-huren/dordrecht/henri-polakstraat/appartement-525057": {
@@ -31,6 +31,19 @@
    "site": "Directwonen",
    "titel": "K. Nieuwstraat, Dordrecht",
    "url": "https://directwonen.nl/huurwoningen-huren/dordrecht/korte-nieuwstraat/appartement-524959"
+  },
+  "https://huurportaal.nl/listings/2-bedrooms-appartement-surface-area-66m2-p776ff2": {
+   "detail": true,
+   "first_seen": 1797662007,
+   "img": "https://huurstunt.nl/rental-images-resize/750b5296-21c5-4a70-843d-48a5f04b2628/01a2833a-fb01-7608-a597-2eed523a56ff/01a2833a-fb0d-7a51-9246-358b591c0b4a.jpeg",
+   "plaats": "ridderkerk",
+   "pogingen": 1,
+   "prijs": 575,
+   "published": 1797646713,
+   "seed": false,
+   "site": "Huurportaal",
+   "titel": "2 Bedrooms Appartement Surface Area 66M2",
+   "url": "https://huurportaal.nl/listings/2-bedrooms-appartement-surface-area-66m2-p776ff2"
   },
   "https://huurportaal.nl/listings/2-bedrooms-appartement-surface-area-74m2-pdb65a1": {
    "detail": true,
@@ -621,6 +634,7 @@
   "https://huurportaal.nl/listings/1-bedroom-appartement-surface-area-39m2-p0c0999": 1792230133,
   "https://huurportaal.nl/listings/1-bedroom-appartement-surface-area-39m2-p334f0a": 1792146878,
   "https://huurportaal.nl/listings/1-bedroom-appartement-surface-area-45m2-p0465e7": 1792146878,
+  "https://huurportaal.nl/listings/2-bedrooms-appartement-surface-area-66m2-p776ff2": 1797662007,
   "https://huurportaal.nl/listings/2-bedrooms-appartement-surface-area-74m2-pdb65a1": 1796900091,
   "https://huurportaal.nl/listings/2-room-apartment-to-let-in-johan-de-wittstraat-27a-3311-kg-dordrecht-netherlands-pc0ece0": 1793785158,
   "https://huurportaal.nl/listings/2-room-apartment-to-let-in-johan-de-wittstraat-27c-3311-kg-dordrecht-netherlands-p16464a": 1792647171,
@@ -753,8 +767,8 @@
   },
   "Huurportaal": {
    "fouten": 1,
-   "in_plaatsen": 68,
-   "kaarten": 68
+   "in_plaatsen": 69,
+   "kaarten": 69
   },
   "Huurstunt": {
    "fouten": 12,
@@ -768,9 +782,9 @@
   },
   "_details": {
    "fouten": {},
-   "met_datum": 0,
-   "met_foto": 0,
-   "opgehaald": 0
+   "met_datum": 1,
+   "met_foto": 1,
+   "opgehaald": 1
   },
   "vb&t": {
    "fouten": 0,
