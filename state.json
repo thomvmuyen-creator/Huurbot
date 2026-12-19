@@ -1,11 +1,11 @@
 {
  "health": {
   "Directwonen": 0,
-  "HS Makelaars": 24,
+  "HS Makelaars": 25,
   "Huurportaal": 0,
-  "Huurstunt": 146,
+  "Huurstunt": 147,
   "Ikwilhuren.nu": 0,
-  "vb&t": 254
+  "vb&t": 255
  },
  "listings": {
   "https://directwonen.nl/huurwoningen-huren/dordrecht/henri-polakstraat/appartement-525057": {
@@ -461,6 +461,19 @@
    "titel": "Te Huur Appartement Henri Polakstraat 156 In Dordrecht",
    "url": "https://huurportaal.nl/listings/te-huur-appartement-henri-polakstraat-156-in-dordrecht-p288683"
   },
+  "https://huurportaal.nl/listings/te-huur-appartement-johan-de-wittstraat-in-dordrecht-p22d255": {
+   "detail": true,
+   "first_seen": 1797711499,
+   "img": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/6af2d155-96b1-5dd8-9501-8356b36b145c/f95b93a4-bbc7-53d9-9937-f479be69f2b8?original_uri=https%3A%2F%2Fvenumfilestore.blob.core.windows.net%2Fpub%2F2d928038%2F16ba%2F4dfe%2F9586%2F68dae4cb53e1%2F%24l%2Fwhatsapp%2520image%25202026-10-13%2520at%252014.09.57%2520%281%29.jpeg&sig=fc923a64a29907e9b933bc026e2985539e5905158730200c50d333452bf6f628&width=1200&auto=webp",
+   "plaats": "dordrecht",
+   "pogingen": 1,
+   "prijs": 1450,
+   "published": 1797696888,
+   "seed": false,
+   "site": "Huurportaal",
+   "titel": "Te Huur Appartement Johan De Wittstraat In Dordrecht",
+   "url": "https://huurportaal.nl/listings/te-huur-appartement-johan-de-wittstraat-in-dordrecht-p22d255"
+  },
   "https://huurportaal.nl/listings/te-huur-appartement-korte-nieuwstraat-in-dordrecht-p1d931a": {
    "detail": true,
    "first_seen": 1796694555,
@@ -710,6 +723,7 @@
   "https://huurportaal.nl/listings/te-huur-appartement-jan-van-der-heydenstraat-in-hendrik-ido-ambacht-pe7760c": 1792146878,
   "https://huurportaal.nl/listings/te-huur-appartement-johan-de-wittstraat-in-dordrecht-p068d6d": 1792146878,
   "https://huurportaal.nl/listings/te-huur-appartement-johan-de-wittstraat-in-dordrecht-p228d98": 1792146878,
+  "https://huurportaal.nl/listings/te-huur-appartement-johan-de-wittstraat-in-dordrecht-p22d255": 1797711499,
   "https://huurportaal.nl/listings/te-huur-appartement-johan-de-wittstraat-in-dordrecht-p243890": 1792146878,
   "https://huurportaal.nl/listings/te-huur-appartement-johan-de-wittstraat-in-dordrecht-p975a1f": 1792146878,
   "https://huurportaal.nl/listings/te-huur-appartement-johan-de-wittstraat-in-dordrecht-pf7319f": 1792716804,
@@ -769,9 +783,9 @@
   },
   "_details": {
    "fouten": {},
-   "met_datum": 0,
-   "met_foto": 0,
-   "opgehaald": 0
+   "met_datum": 1,
+   "met_foto": 1,
+   "opgehaald": 1
   },
   "vb&t": {
    "fouten": 0,
