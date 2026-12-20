@@ -1,11 +1,11 @@
 {
  "health": {
   "Directwonen": 0,
-  "HS Makelaars": 0,
+  "HS Makelaars": 1,
   "Huurportaal": 0,
-  "Huurstunt": 150,
+  "Huurstunt": 151,
   "Ikwilhuren.nu": 0,
-  "vb&t": 258
+  "vb&t": 259
  },
  "listings": {
   "https://directwonen.nl/huurwoningen-huren/dordrecht/henri-polakstraat/appartement-525057": {
@@ -31,6 +31,18 @@
    "site": "Directwonen",
    "titel": "K. Nieuwstraat, Dordrecht",
    "url": "https://directwonen.nl/huurwoningen-huren/dordrecht/korte-nieuwstraat/appartement-524959"
+  },
+  "https://directwonen.nl/huurwoningen-huren/dordrecht/visstraat/appartement-525519": {
+   "detail": true,
+   "first_seen": 1797772797,
+   "img": "https://resources.directwonen.nl/image/7c975e5c-64a4-49ed-93cf-f71a8b3d7976",
+   "plaats": "dordrecht",
+   "pogingen": 1,
+   "prijs": 1250,
+   "seed": false,
+   "site": "Directwonen",
+   "titel": "Visstraat, Dordrecht",
+   "url": "https://directwonen.nl/huurwoningen-huren/dordrecht/visstraat/appartement-525519"
   },
   "https://huurportaal.nl/listings/2-bedrooms-appartement-surface-area-66m2-p776ff2": {
    "detail": true,
@@ -96,19 +108,6 @@
    "site": "Huurportaal",
    "titel": "Apartment At Cederhout Zuid Holland Barendrecht 2994 Hc",
    "url": "https://huurportaal.nl/listings/apartment-at-cederhout-zuid-holland-barendrecht-2994-hc-p6bdaac"
-  },
-  "https://huurportaal.nl/listings/apartment-at-perengaarde-zuid-holland-hendrik-ido-ambacht-3344-ps-p7548a8": {
-   "detail": true,
-   "first_seen": 1795170714,
-   "img": "https://cdn.realmark.cloud/marketsuite/media/projects/3953/publicPhotos/35008c2f-7395-4311-ab50-9ee04d197e61/e5d39252-0af7-4acf-9d31-795fcc7.webp",
-   "plaats": "hendrik-ido-ambacht",
-   "pogingen": 1,
-   "prijs": 1475,
-   "published": 1795143826,
-   "seed": false,
-   "site": "Huurportaal",
-   "titel": "Apartment At Perengaarde Zuid Holland Hendrik Ido Ambacht 3344 Ps",
-   "url": "https://huurportaal.nl/listings/apartment-at-perengaarde-zuid-holland-hendrik-ido-ambacht-3344-ps-p7548a8"
   },
   "https://huurportaal.nl/listings/apartment-at-perengaarde-zuid-holland-hendrik-ido-ambacht-3344-ps-pf3517d": {
    "detail": true,
@@ -213,19 +212,6 @@
    "site": "Huurportaal",
    "titel": "Appartement Te Huur",
    "url": "https://huurportaal.nl/listings/appartement-te-huur-p395519"
-  },
-  "https://huurportaal.nl/listings/appartement-te-huur-p7a17a8": {
-   "detail": true,
-   "first_seen": 1795170708,
-   "img": "https://cloud.funda.nl/tiara-media/6f3720cb-6609-4f1d-852a-8ac28791bac6/8a8e020a-d947-4732-8001-36409c115ea8",
-   "plaats": "dordrecht",
-   "pogingen": 1,
-   "prijs": 1285,
-   "published": 1795168972,
-   "seed": false,
-   "site": "Huurportaal",
-   "titel": "Appartement Te Huur",
-   "url": "https://huurportaal.nl/listings/appartement-te-huur-p7a17a8"
   },
   "https://huurportaal.nl/listings/appartement-te-huur-p9f1e5c": {
    "detail": true,
@@ -487,6 +473,19 @@
    "titel": "Te Huur Appartement Korte Nieuwstraat In Dordrecht",
    "url": "https://huurportaal.nl/listings/te-huur-appartement-korte-nieuwstraat-in-dordrecht-p1d931a"
   },
+  "https://huurportaal.nl/listings/te-huur-appartement-korte-nieuwstraat-in-dordrecht-p4d2ec5": {
+   "detail": true,
+   "first_seen": 1797772802,
+   "img": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/73985397-f37e-526c-87a5-0290911b8b9c/72a2c794-acbf-5fc9-b016-1689a8eb1490?original_uri=https%3A%2F%2Fws01.mediazo.nl%2Fdata%2Fobjects%2F91%2F82565%2F2384386.png&sig=ecd62328c681bd0223c8e964becbd2d58c40f1e38742836f61e9940b01da5960&width=1200&auto=webp",
+   "plaats": "dordrecht",
+   "pogingen": 1,
+   "prijs": 1525,
+   "published": 1797696883,
+   "seed": false,
+   "site": "Huurportaal",
+   "titel": "Te Huur Appartement Korte Nieuwstraat In Dordrecht",
+   "url": "https://huurportaal.nl/listings/te-huur-appartement-korte-nieuwstraat-in-dordrecht-p4d2ec5"
+  },
   "https://huurportaal.nl/listings/te-huur-appartement-vierwiekenplein-102-b-9-in-oud-beijerland-paa6230": {
    "detail": true,
    "first_seen": 1796773152,
@@ -609,6 +608,7 @@
   "https://directwonen.nl/huurwoningen-huren/dordrecht/raamstraat/appartement-520558": 1792146878,
   "https://directwonen.nl/huurwoningen-huren/dordrecht/steegoversloot/appartement-520486": 1792146878,
   "https://directwonen.nl/huurwoningen-huren/dordrecht/troelstraweg/woning-522196": 1793380484,
+  "https://directwonen.nl/huurwoningen-huren/dordrecht/visstraat/appartement-525519": 1797772802,
   "https://directwonen.nl/huurwoningen-huren/dordrecht/voorstraat/studio-521189": 1792146878,
   "https://directwonen.nl/huurwoningen-huren/hendrik-ido-ambacht/jan-van-der-heydenstraat/appartement-521430": 1792146878,
   "https://directwonen.nl/huurwoningen-huren/hoogvliet-rotterdam": 1792146878,
@@ -728,6 +728,7 @@
   "https://huurportaal.nl/listings/te-huur-appartement-johan-de-wittstraat-in-dordrecht-p975a1f": 1792146878,
   "https://huurportaal.nl/listings/te-huur-appartement-johan-de-wittstraat-in-dordrecht-pf7319f": 1792716804,
   "https://huurportaal.nl/listings/te-huur-appartement-korte-nieuwstraat-in-dordrecht-p1d931a": 1796694567,
+  "https://huurportaal.nl/listings/te-huur-appartement-korte-nieuwstraat-in-dordrecht-p4d2ec5": 1797772802,
   "https://huurportaal.nl/listings/te-huur-appartement-octant-91-in-dordrecht-p985884": 1792630276,
   "https://huurportaal.nl/listings/te-huur-appartement-slobbegors-in-oud-beijerland-p1315f4": 1792146878,
   "https://huurportaal.nl/listings/te-huur-appartement-van-beuningenhaven-126-in-barendrecht-pdcb35c": 1792146878,
@@ -758,13 +759,13 @@
  "status": {
   "Directwonen": {
    "fouten": 0,
-   "in_plaatsen": 34,
+   "in_plaatsen": 36,
    "kaarten": 43
   },
   "HS Makelaars": {
-   "fouten": 0,
-   "in_plaatsen": 1,
-   "kaarten": 2
+   "fouten": 1,
+   "in_plaatsen": 0,
+   "kaarten": 0
   },
   "Huurportaal": {
    "fouten": 1,
@@ -783,9 +784,9 @@
   },
   "_details": {
    "fouten": {},
-   "met_datum": 0,
-   "met_foto": 0,
-   "opgehaald": 0
+   "met_datum": 1,
+   "met_foto": 2,
+   "opgehaald": 2
   },
   "vb&t": {
    "fouten": 0,
