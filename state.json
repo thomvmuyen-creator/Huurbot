@@ -1,11 +1,11 @@
 {
  "health": {
   "Directwonen": 0,
-  "HS Makelaars": 1,
+  "HS Makelaars": 0,
   "Huurportaal": 0,
-  "Huurstunt": 151,
+  "Huurstunt": 152,
   "Ikwilhuren.nu": 0,
-  "vb&t": 259
+  "vb&t": 260
  },
  "listings": {
   "https://directwonen.nl/huurwoningen-huren/dordrecht/henri-polakstraat/appartement-525057": {
@@ -43,6 +43,18 @@
    "site": "Directwonen",
    "titel": "Visstraat, Dordrecht",
    "url": "https://directwonen.nl/huurwoningen-huren/dordrecht/visstraat/appartement-525519"
+  },
+  "https://directwonen.nl/huurwoningen-huren/ridderkerk/henegouwsestraat/woning-525524": {
+   "detail": true,
+   "first_seen": 1797789007,
+   "img": "https://resources.directwonen.nl/image/41fbc3e7-e633-491a-b927-e97b33a64136",
+   "plaats": "ridderkerk",
+   "pogingen": 1,
+   "prijs": 575,
+   "seed": false,
+   "site": "Directwonen",
+   "titel": "Henegouwsestraat, Ridderkerk",
+   "url": "https://directwonen.nl/huurwoningen-huren/ridderkerk/henegouwsestraat/woning-525524"
   },
   "https://huurportaal.nl/listings/2-bedrooms-appartement-surface-area-66m2-p776ff2": {
    "detail": true,
@@ -616,6 +628,7 @@
   "https://directwonen.nl/huurwoningen-huren/numansdorp": 1793127255,
   "https://directwonen.nl/huurwoningen-huren/oud-beijerland/slobbegors/appartement-519652": 1792146878,
   "https://directwonen.nl/huurwoningen-huren/oud-beijerland/slobbegors/appartement-521374": 1792146878,
+  "https://directwonen.nl/huurwoningen-huren/ridderkerk/henegouwsestraat/woning-525524": 1797789012,
   "https://directwonen.nl/huurwoningen-huren/schiedam": 1792146878,
   "https://directwonen.nl/huurwoningen-huren/spijkenisse": 1792146878,
   "https://directwonen.nl/huurwoningen-huren/zuidland": 1792146878,
@@ -759,13 +772,13 @@
  "status": {
   "Directwonen": {
    "fouten": 0,
-   "in_plaatsen": 36,
+   "in_plaatsen": 39,
    "kaarten": 43
   },
   "HS Makelaars": {
-   "fouten": 1,
-   "in_plaatsen": 0,
-   "kaarten": 0
+   "fouten": 0,
+   "in_plaatsen": 1,
+   "kaarten": 2
   },
   "Huurportaal": {
    "fouten": 1,
@@ -784,9 +797,9 @@
   },
   "_details": {
    "fouten": {},
-   "met_datum": 1,
-   "met_foto": 2,
-   "opgehaald": 2
+   "met_datum": 0,
+   "met_foto": 1,
+   "opgehaald": 1
   },
   "vb&t": {
    "fouten": 0,
