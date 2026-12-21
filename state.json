@@ -1,11 +1,11 @@
 {
  "health": {
   "Directwonen": 0,
-  "HS Makelaars": 4,
+  "HS Makelaars": 5,
   "Huurportaal": 0,
-  "Huurstunt": 156,
+  "Huurstunt": 157,
   "Ikwilhuren.nu": 0,
-  "vb&t": 264
+  "vb&t": 265
  },
  "listings": {
   "https://directwonen.nl/huurwoningen-huren/dordrecht/henri-polakstraat/appartement-525057": {
@@ -367,6 +367,19 @@
    "titel": "Lijnbaan 217 Dordrecht",
    "url": "https://huurportaal.nl/listings/lijnbaan-217-dordrecht-p493fa7"
   },
+  "https://huurportaal.nl/listings/mvgm-te-huur-cuyplaan-aelbert-23-hendrik-ido-ambacht-p824966": {
+   "detail": true,
+   "first_seen": 1797882738,
+   "img": "https://ikwilhuren.nu/media/6c/6c1318f21b709cc09155122768cfa4ec/1600/img-8219.jpg",
+   "plaats": "hendrik-ido-ambacht",
+   "pogingen": 1,
+   "prijs": 1600,
+   "published": 1797851691,
+   "seed": false,
+   "site": "Huurportaal",
+   "titel": "Mvgm Te Huur Cuyplaan Aelbert 23 Hendrik Ido Ambacht",
+   "url": "https://huurportaal.nl/listings/mvgm-te-huur-cuyplaan-aelbert-23-hendrik-ido-ambacht-p824966"
+  },
   "https://huurportaal.nl/listings/mvgm-te-huur-schumannstraat-1-oud-beijerland-p289116": {
    "detail": true,
    "first_seen": 1796491654,
@@ -719,6 +732,7 @@
   "https://huurportaal.nl/listings/liv-residential-woning-van-beuningenhaven-79-2993ej-barendrecht-in-barendrecht-barendrecht-pc2deb4": 1794257112,
   "https://huurportaal.nl/listings/mauritsweg-157-livable-tijdelijke-ruimteoplossingen-728d27": 1792403210,
   "https://huurportaal.nl/listings/mvgm-te-huur-adrianapolder-75-barendrecht-p91852d": 1793263966,
+  "https://huurportaal.nl/listings/mvgm-te-huur-cuyplaan-aelbert-23-hendrik-ido-ambacht-p824966": 1797882738,
   "https://huurportaal.nl/listings/mvgm-te-huur-hofnar-55-rhoon-pf22e97": 1792230133,
   "https://huurportaal.nl/listings/mvgm-te-huur-schumannstraat-1-oud-beijerland-p289116": 1796491654,
   "https://huurportaal.nl/listings/mvgm-te-huur-vivaldistraat-23-oud-beijerland-pf16e35": 1792230133,
@@ -772,8 +786,8 @@
  "status": {
   "Directwonen": {
    "fouten": 0,
-   "in_plaatsen": 41,
-   "kaarten": 43
+   "in_plaatsen": 39,
+   "kaarten": 41
   },
   "HS Makelaars": {
    "fouten": 1,
@@ -782,8 +796,8 @@
   },
   "Huurportaal": {
    "fouten": 1,
-   "in_plaatsen": 69,
-   "kaarten": 69
+   "in_plaatsen": 71,
+   "kaarten": 71
   },
   "Huurstunt": {
    "fouten": 12,
@@ -797,7 +811,7 @@
   },
   "_details": {
    "fouten": {},
-   "met_datum": 0,
+   "met_datum": 1,
    "met_foto": 1,
    "opgehaald": 1
   },
