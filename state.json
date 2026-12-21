@@ -1,11 +1,11 @@
 {
  "health": {
   "Directwonen": 0,
-  "HS Makelaars": 3,
+  "HS Makelaars": 4,
   "Huurportaal": 0,
-  "Huurstunt": 155,
+  "Huurstunt": 156,
   "Ikwilhuren.nu": 0,
-  "vb&t": 263
+  "vb&t": 264
  },
  "listings": {
   "https://directwonen.nl/huurwoningen-huren/dordrecht/henri-polakstraat/appartement-525057": {
@@ -43,6 +43,18 @@
    "site": "Directwonen",
    "titel": "Visstraat, Dordrecht",
    "url": "https://directwonen.nl/huurwoningen-huren/dordrecht/visstraat/appartement-525519"
+  },
+  "https://directwonen.nl/huurwoningen-huren/poortugaal/hekstraat/appartement-525540": {
+   "detail": true,
+   "first_seen": 1797848580,
+   "img": "https://resources.directwonen.nl/image/416d2f77-2140-49d4-96d4-f629fc81670a",
+   "plaats": "poortugaal",
+   "pogingen": 1,
+   "prijs": 850,
+   "seed": false,
+   "site": "Directwonen",
+   "titel": "Hekstraat, Poortugaal",
+   "url": "https://directwonen.nl/huurwoningen-huren/poortugaal/hekstraat/appartement-525540"
   },
   "https://directwonen.nl/huurwoningen-huren/ridderkerk/henegouwsestraat/woning-525524": {
    "detail": true,
@@ -615,6 +627,7 @@
   "https://directwonen.nl/huurwoningen-huren/numansdorp": 1793127255,
   "https://directwonen.nl/huurwoningen-huren/oud-beijerland/slobbegors/appartement-519652": 1792146878,
   "https://directwonen.nl/huurwoningen-huren/oud-beijerland/slobbegors/appartement-521374": 1792146878,
+  "https://directwonen.nl/huurwoningen-huren/poortugaal/hekstraat/appartement-525540": 1797848585,
   "https://directwonen.nl/huurwoningen-huren/ridderkerk/henegouwsestraat/woning-525524": 1797789012,
   "https://directwonen.nl/huurwoningen-huren/schiedam": 1792146878,
   "https://directwonen.nl/huurwoningen-huren/spijkenisse": 1792146878,
@@ -759,7 +772,7 @@
  "status": {
   "Directwonen": {
    "fouten": 0,
-   "in_plaatsen": 39,
+   "in_plaatsen": 41,
    "kaarten": 43
   },
   "HS Makelaars": {
@@ -785,8 +798,8 @@
   "_details": {
    "fouten": {},
    "met_datum": 0,
-   "met_foto": 0,
-   "opgehaald": 0
+   "met_foto": 1,
+   "opgehaald": 1
   },
   "vb&t": {
    "fouten": 0,
