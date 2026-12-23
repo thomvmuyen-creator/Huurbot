@@ -1,11 +1,11 @@
 {
  "health": {
   "Directwonen": 0,
-  "HS Makelaars": 9,
+  "HS Makelaars": 10,
   "Huurportaal": 0,
-  "Huurstunt": 161,
+  "Huurstunt": 162,
   "Ikwilhuren.nu": 0,
-  "vb&t": 269
+  "vb&t": 270
  },
  "listings": {
   "https://directwonen.nl/huurwoningen-huren/dordrecht/henri-polakstraat/appartement-525057": {
@@ -830,7 +830,7 @@
    "opgehaald": 0
   },
   "vb&t": {
-   "fouten": 5,
+   "fouten": 0,
    "in_plaatsen": 0,
    "kaarten": 0
   }
