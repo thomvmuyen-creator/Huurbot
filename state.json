@@ -1,11 +1,11 @@
 {
  "health": {
   "Directwonen": 0,
-  "HS Makelaars": 14,
+  "HS Makelaars": 15,
   "Huurportaal": 0,
-  "Huurstunt": 166,
+  "Huurstunt": 167,
   "Ikwilhuren.nu": 0,
-  "vb&t": 274
+  "vb&t": 275
  },
  "listings": {
   "https://directwonen.nl/huurwoningen-huren/dordrecht/henri-polakstraat/appartement-525057": {
@@ -314,19 +314,6 @@
    "site": "Huurportaal",
    "titel": "Korte Nieuwstraat Dordrecht",
    "url": "https://huurportaal.nl/listings/korte-nieuwstraat-dordrecht-p2f2886"
-  },
-  "https://huurportaal.nl/listings/lijnbaan-185-dordrecht-p5432d0": {
-   "detail": true,
-   "first_seen": 1795498370,
-   "img": "https://nmgwonen.nl/wp-content/uploads/sites/3/eyemove/wonen/34.792.338/woningfotos-7-0-8-2-70820429_03-1536x1024.jpg",
-   "plaats": "dordrecht",
-   "pogingen": 1,
-   "prijs": 1158,
-   "published": 1795497436,
-   "seed": false,
-   "site": "Huurportaal",
-   "titel": "Lijnbaan 185 Dordrecht",
-   "url": "https://huurportaal.nl/listings/lijnbaan-185-dordrecht-p5432d0"
   },
   "https://huurportaal.nl/listings/lijnbaan-203-dordrecht-p8aff00": {
    "detail": true,
@@ -797,8 +784,8 @@
   },
   "Huurportaal": {
    "fouten": 1,
-   "in_plaatsen": 69,
-   "kaarten": 69
+   "in_plaatsen": 68,
+   "kaarten": 68
   },
   "Huurstunt": {
    "fouten": 12,
