@@ -1,11 +1,11 @@
 {
  "health": {
   "Directwonen": 0,
-  "HS Makelaars": 5,
+  "HS Makelaars": 6,
   "Huurportaal": 0,
-  "Huurstunt": 182,
+  "Huurstunt": 183,
   "Ikwilhuren.nu": 0,
-  "vb&t": 290
+  "vb&t": 291
  },
  "listings": {
   "https://directwonen.nl/huurwoningen-huren/dordrecht/henri-polakstraat/appartement-525057": {
@@ -120,19 +120,6 @@
    "titel": "Apartment At Perengaarde Zuid Holland Hendrik Ido Ambacht 3344 Ps",
    "url": "https://huurportaal.nl/listings/apartment-at-perengaarde-zuid-holland-hendrik-ido-ambacht-3344-ps-pf3517d"
   },
-  "https://huurportaal.nl/listings/apartment-at-zonnedauw-zuid-holland-papendrecht-3353-cz-pc85bf8": {
-   "detail": true,
-   "first_seen": 1795809447,
-   "img": "https://cdn.realmark.cloud/marketsuite/media/projects/3940/publicPhotos/db60f349-fb79-423d-9ff7-878307ad1b93/27f13f6f-2e24-41c9-80f7-bdcc832.webp",
-   "plaats": "papendrecht",
-   "pogingen": 1,
-   "prijs": 1225,
-   "published": 1795795458,
-   "seed": false,
-   "site": "Huurportaal",
-   "titel": "Apartment At Zonnedauw Zuid Holland Papendrecht 3353 Cz",
-   "url": "https://huurportaal.nl/listings/apartment-at-zonnedauw-zuid-holland-papendrecht-3353-cz-pc85bf8"
-  },
   "https://huurportaal.nl/listings/apartment-for-rent-at-mauritsstraat-netherlands-p45cf46": {
    "detail": true,
    "first_seen": 1796226759,
@@ -158,19 +145,6 @@
    "site": "Huurportaal",
    "titel": "Apartment For Rent In Dordrecht Lenghengang 24 Netherlands",
    "url": "https://huurportaal.nl/listings/apartment-for-rent-in-dordrecht-lenghengang-24-netherlands-pe2e93a"
-  },
-  "https://huurportaal.nl/listings/appartement-te-huur-centrum-raamstraat-in-dordrecht-pa697b7": {
-   "detail": true,
-   "first_seen": 1795809441,
-   "img": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/feae3691-9db7-5833-af27-fb31bb040985/04856ffa-2f3a-5a9f-ab5d-7f4406a97794?original_uri=https%3A%2F%2Fimages.realworks.nl%2Fservlets%2Fimages%2Fmedia.objectmedia%2F296701291.jpg%3Fportalid%3D8%26check%3Dapi_sha256%253Aa5eb7c3085464f15a1af108359d7283a95b727ea1394b4155c46daa9abedfd65%26resize%3D4&sig=0e557d7fdb33ec53025cb28bbdc1372930f31d3ff45e06b7dda8a6dba9772903&width=1200&auto=webp",
-   "plaats": "dordrecht",
-   "pogingen": 1,
-   "prijs": 1550,
-   "published": 1795795865,
-   "seed": false,
-   "site": "Huurportaal",
-   "titel": "Appartement Te Huur Centrum Raamstraat In Dordrecht",
-   "url": "https://huurportaal.nl/listings/appartement-te-huur-centrum-raamstraat-in-dordrecht-pa697b7"
   },
   "https://huurportaal.nl/listings/appartement-te-huur-p12e88d": {
    "detail": true,
