@@ -1,11 +1,11 @@
 {
  "health": {
   "Directwonen": 0,
-  "HS Makelaars": 4,
+  "HS Makelaars": 5,
   "Huurportaal": 0,
-  "Huurstunt": 181,
+  "Huurstunt": 182,
   "Ikwilhuren.nu": 0,
-  "vb&t": 289
+  "vb&t": 290
  },
  "listings": {
   "https://directwonen.nl/huurwoningen-huren/dordrecht/henri-polakstraat/appartement-525057": {
@@ -171,19 +171,6 @@
    "site": "Huurportaal",
    "titel": "Appartement Te Huur Centrum Raamstraat In Dordrecht",
    "url": "https://huurportaal.nl/listings/appartement-te-huur-centrum-raamstraat-in-dordrecht-pa697b7"
-  },
-  "https://huurportaal.nl/listings/appartement-te-huur-p0cd94e": {
-   "detail": true,
-   "first_seen": 1795777997,
-   "img": "https://cloud.funda.nl/tiara-media/99e9606e-4654-4981-a148-cfd595711a05/24810d11-794a-4287-87df-744f73a1682d",
-   "plaats": "dordrecht",
-   "pogingen": 1,
-   "prijs": 1500,
-   "published": 1795748593,
-   "seed": false,
-   "site": "Huurportaal",
-   "titel": "Appartement Te Huur",
-   "url": "https://huurportaal.nl/listings/appartement-te-huur-p0cd94e"
   },
   "https://huurportaal.nl/listings/appartement-te-huur-p12e88d": {
    "detail": true,
@@ -574,19 +561,6 @@
    "site": "Huurportaal",
    "titel": "Woning Te Huur",
    "url": "https://huurportaal.nl/listings/woning-te-huur-p38065f"
-  },
-  "https://huurportaal.nl/listings/woning-te-huur-voorstraat-207a-3311ep-dordrecht-p0fc2e8": {
-   "detail": true,
-   "first_seen": 1795778003,
-   "img": "https://d1zsattj8yq64o.cloudfront.net/media/22801908/.jpg",
-   "plaats": "dordrecht",
-   "pogingen": 1,
-   "prijs": 1500,
-   "published": 1795760844,
-   "seed": false,
-   "site": "Huurportaal",
-   "titel": "Woning Te Huur Voorstraat 207A 3311Ep Dordrecht",
-   "url": "https://huurportaal.nl/listings/woning-te-huur-voorstraat-207a-3311ep-dordrecht-p0fc2e8"
   },
   "https://huurportaal.nl/listings/wordt-jij-onze-nieuwe-huisgenoot-p8d3b8a": {
    "detail": true,
