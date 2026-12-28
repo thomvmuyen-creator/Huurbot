@@ -1,11 +1,11 @@
 {
  "health": {
   "Directwonen": 0,
-  "HS Makelaars": 8,
+  "HS Makelaars": 9,
   "Huurportaal": 0,
-  "Huurstunt": 185,
+  "Huurstunt": 186,
   "Ikwilhuren.nu": 0,
-  "vb&t": 293
+  "vb&t": 294
  },
  "listings": {
   "https://directwonen.nl/huurwoningen-huren/dordrecht/henri-polakstraat/appartement-525057": {
@@ -93,6 +93,19 @@
    "site": "Huurportaal",
    "titel": "2 Bedrooms Appartement Surface Area 74M2",
    "url": "https://huurportaal.nl/listings/2-bedrooms-appartement-surface-area-74m2-pdb65a1"
+  },
+  "https://huurportaal.nl/listings/a-cozy-well-furnished-room-pe7976d": {
+   "detail": true,
+   "first_seen": 1798456254,
+   "img": "https://resources.kamernet.nl/image/bd7015aa-afb0-4563-a3f9-ef44ed552a48",
+   "plaats": "barendrecht",
+   "pogingen": 1,
+   "prijs": 650,
+   "published": 1798434569,
+   "seed": false,
+   "site": "Huurportaal",
+   "titel": "A Cozy Well Furnished Room",
+   "url": "https://huurportaal.nl/listings/a-cozy-well-furnished-room-pe7976d"
   },
   "https://huurportaal.nl/listings/apartment-at-cederhout-zuid-holland-barendrecht-2994-hc-p6bdaac": {
    "detail": true,
@@ -236,19 +249,6 @@
    "site": "Huurportaal",
    "titel": "Huurwoning Ridderkerk",
    "url": "https://huurportaal.nl/listings/huurwoning-ridderkerk-p619c35"
-  },
-  "https://huurportaal.nl/listings/huurwoning-ridderkerk-pb4dd57": {
-   "detail": true,
-   "first_seen": 1795862435,
-   "img": "https://www.gapph.nl/images/woonruimte/tijdelijke-huurwoning-ridderkerk-1941-20454-800.jpg",
-   "plaats": "ridderkerk",
-   "pogingen": 1,
-   "prijs": 625,
-   "published": 1795842694,
-   "seed": false,
-   "site": "Huurportaal",
-   "titel": "Huurwoning Ridderkerk",
-   "url": "https://huurportaal.nl/listings/huurwoning-ridderkerk-pb4dd57"
   },
   "https://huurportaal.nl/listings/kamer-12m2-in-gedeeld-appartement-per-february-1st-p1c617f": {
    "detail": true,
@@ -603,6 +603,7 @@
   "https://huurportaal.nl/listings/2-room-in-the-heart-of-historic-dordrecht-ff67c3": 1795220269,
   "https://huurportaal.nl/listings/2-room-in-the-heart-of-historic-dordrecht-p95cda5": 1795470187,
   "https://huurportaal.nl/listings/3-bedrooms-appartement-surface-area-79m2-p54c758": 1793263966,
+  "https://huurportaal.nl/listings/a-cozy-well-furnished-room-pe7976d": 1798456254,
   "https://huurportaal.nl/listings/apartment-at-cederhout-zuid-holland-barendrecht-2994-hc-p6bdaac": 1796319301,
   "https://huurportaal.nl/listings/apartment-at-perengaarde-zuid-holland-hendrik-ido-ambacht-3344-pr-p840edd": 1792476307,
   "https://huurportaal.nl/listings/apartment-at-perengaarde-zuid-holland-hendrik-ido-ambacht-3344-ps-p7548a8": 1795170714,
@@ -732,8 +733,8 @@
   },
   "Huurportaal": {
    "fouten": 1,
-   "in_plaatsen": 64,
-   "kaarten": 65
+   "in_plaatsen": 65,
+   "kaarten": 66
   },
   "Huurstunt": {
    "fouten": 12,
@@ -747,9 +748,9 @@
   },
   "_details": {
    "fouten": {},
-   "met_datum": 0,
-   "met_foto": 0,
-   "opgehaald": 0
+   "met_datum": 1,
+   "met_foto": 1,
+   "opgehaald": 1
   },
   "vb&t": {
    "fouten": 0,
