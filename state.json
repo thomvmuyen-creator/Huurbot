@@ -1,11 +1,11 @@
 {
  "health": {
   "Directwonen": 0,
-  "HS Makelaars": 10,
+  "HS Makelaars": 11,
   "Huurportaal": 0,
-  "Huurstunt": 200,
+  "Huurstunt": 201,
   "Ikwilhuren.nu": 0,
-  "vb&t": 308
+  "vb&t": 309
  },
  "listings": {
   "https://directwonen.nl/huurwoningen-huren/dordrecht/henri-polakstraat/appartement-525057": {
@@ -146,19 +146,6 @@
    "titel": "Apartment At Perengaarde Zuid Holland Hendrik Ido Ambacht 3344 Ps",
    "url": "https://huurportaal.nl/listings/apartment-at-perengaarde-zuid-holland-hendrik-ido-ambacht-3344-ps-pf3517d"
   },
-  "https://huurportaal.nl/listings/apartment-for-rent-at-mauritsstraat-netherlands-p45cf46": {
-   "detail": true,
-   "first_seen": 1796226759,
-   "img": "https://d1rf1jwua027xh.cloudfront.net/portfolio_d485e209-8ec6-440b-b1de-410c3a88652d/listings/listing_b08f8fd5-2b38-4c2d-8310-1efabd776326/media/414_360x240.jpg?Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6ICJodHRwczovL2QxcmYxand1YTAyN3hoLmNsb3VkZnJvbnQubmV0L3BvcnRmb2xpb19kNDg1ZTIwOS04ZWM2LTQ0MGItYjFkZS00MTBjM2E4ODY1MmQvbGlzdGluZ3MvbGlzdGluZ19iMDhmOGZkNS0yYjM4LTRjMmQtODMxMC0xZWZhYmQ3NzYzMjYvbWVkaWEvNDE0XzM2MHgyNDAuanBnIiwgIkNvbmRpdGlvbiI6IHsiRGF0ZUxlc3NUaGFuIjogeyJBV1M6RXBvY2hUaW1lIjogMjE0NzQ4MzY0N319fV19&Signature=HgHJ47Giucf3bR4GTkV9Ji9saPPgh5n91UI5JmmeUbYbNVdcZ%2BfjRKnLqe7VM89NRzCFPpnuZ78CRrL7YPxztPKGOk%2BfduLKexFJCie4A6EclRCE3ZCfFVh530Ok1QqacxGn56ynu58lC47h%2BcbHBiKQDv9CpDIISZofUWL8%2FGRUiJZuFR6ZaCXFQv80a1T%2BzoUuESPrWVlv4efibdTFPb9eoCghYjljiK8JgJUiJz%2FDVFxQWHHl1q5EfM%2BGfKL0GGEQImGmgEx73F7KbILI%2Fyg3EjsfXabc%2FUM8pZATsrMu7ZxIuivE6FVQ4g%2FCGDPw1NX5dsvB7Vo9WnB3ZViy6A%3D%3D&Key-Pair-Id=K194587S03REZY",
-   "plaats": "hendrik-ido-ambacht",
-   "pogingen": 1,
-   "prijs": 836,
-   "published": 1796188288,
-   "seed": false,
-   "site": "Huurportaal",
-   "titel": "Apartment For Rent At Mauritsstraat Netherlands",
-   "url": "https://huurportaal.nl/listings/apartment-for-rent-at-mauritsstraat-netherlands-p45cf46"
-  },
   "https://huurportaal.nl/listings/apartment-for-rent-in-dordrecht-lenghengang-24-netherlands-pe2e93a": {
    "detail": true,
    "first_seen": 1796491648,
@@ -223,19 +210,6 @@
    "site": "Huurportaal",
    "titel": "Appartement Te Huur",
    "url": "https://huurportaal.nl/listings/appartement-te-huur-pe443fc"
-  },
-  "https://huurportaal.nl/listings/huurwoning-alblasserdam-p05d3fc": {
-   "detail": true,
-   "first_seen": 1796226753,
-   "img": "https://www.gapph.nl/images/woonruimte/tijdelijke-huurwoning-alblasserdam-1706-16856-800.jpg",
-   "plaats": "alblasserdam",
-   "pogingen": 1,
-   "prijs": 481,
-   "published": 1796188555,
-   "seed": false,
-   "site": "Huurportaal",
-   "titel": "Huurwoning Alblasserdam",
-   "url": "https://huurportaal.nl/listings/huurwoning-alblasserdam-p05d3fc"
   },
   "https://huurportaal.nl/listings/huurwoning-ridderkerk-p619c35": {
    "detail": true,
